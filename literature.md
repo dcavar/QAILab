@@ -2,7 +2,10 @@
 
 Created: [Damir Cavar], 2026-10-02
 
-Last change: [Damir Cavar], 2026-10-02
+Last change: [Damir Cavar], 2026-12-15
+
+
+- <a href="/quantum.html" target="_blank">Bibliography</a>
 
 
 ## Books
