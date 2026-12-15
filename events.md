@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Events"
 date: 2026-12-15 11:00:00 -0500
 description: "Quantum AI (QAI) at the Quantum Computing Lab Events."
@@ -7,7 +6,7 @@ categories: [quantum, AI]
 tags: [AI, QAI, Quantum_Computing, Events]
 author: Damir Cavar
 ---
-
+# Events
 
 - Join us at the [Quantum AI 2026 Conference Preparation](https://qnlp.ai/) this August, 2026!
 - There was a [news article about the Quantum NLP Study Group](https://news.iu.edu/live/news/37695-iu-led-research-project-aims-to-improve)

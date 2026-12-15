@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Old News"
 date: 2026-12-15 11:00:00 -0500
 description: "Quantum AI (QAI) at the Quantum Computing Lab Old News."
@@ -7,6 +6,7 @@ categories: [quantum, AI]
 tags: [AI, QAI, Quantum_Computing, News]
 author: Damir Cavar
 ---
+# Old News
 
 Created: [Damir Cavar], 2026-08-21
 

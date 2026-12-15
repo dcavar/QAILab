@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Introduction"
 date: 2026-12-15 11:00:00 -0500
 description: "Quantum AI (QAI) at the Quantum Computing Lab Introduction."
@@ -7,6 +6,7 @@ categories: [quantum, AI]
 tags: [AI, QAI, Quantum_Computing]
 author: Damir Cavar
 ---
+# Introduction
 
 The Quantum AI in the AI &amp; NLP Lab is currently a study group focusing on the most recent papers in Quantum AI. Our goal is to familiarize participants with the different tools and environments for QAI and work on interesting questions related to Quantum and AI related computation or cognitive aspects of AI, NLP, and quantum models.
 

@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Quantum Computing Lab Team"
 date: 2026-12-15 11:00:00 -0500
 description: "Quantum AI (QAI) at the Quantum Computing Lab Quantum Computing Lab Team."
@@ -7,6 +6,8 @@ categories: [quantum, AI]
 tags: [AI, QAI, Quantum_Computing, Team]
 author: Damir Cavar
 ---
+
+# Quantum Computing Lab Team
 
 | ------| ------- |
 | [Dr. Damir Cavar](https://www.linkedin.com/in/damircavar/) | |

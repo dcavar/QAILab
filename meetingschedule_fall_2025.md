@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Schedule of Meetings during Fall 2025"
 date: 2025-12-12 11:00:00 -0500
 description: "Quantum AI (QAI) at the Quantum Computing Lab Schedule of Meetings during Fall 2025."
@@ -7,6 +6,7 @@ categories: [quantum, AI]
 tags: [AI, QAI, Quantum_Computing, Schedule, 2025]
 author: Damir Cavar
 ---
+# Schedule of Meetings during Fall 2025
 
 Created: [Damir Cavar], 2025-12-12
 

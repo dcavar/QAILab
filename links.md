@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Links"
 date: 2026-12-15 11:00:00 -0500
 description: "Quantum AI (QAI) and Quantum Computing Lab Links."
@@ -7,6 +6,7 @@ categories: [quantum, AI]
 tags: [AI, QAI, Quantum_Computing, Links]
 author: Damir Cavar
 ---
+# Links
 
 - [Center for Quantum Technologies (CQT) - Indiana University, Purdue University, University of Notre Dame](https://www.purdue.edu/cqt/)
     - [Center for Quantum Technologies (CQT) - NSF Site](https://iucrc.nsf.gov/centers/center-for-quantum-technologies/)

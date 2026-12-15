@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Literature"
 date: 2026-12-15 11:00:00 -0500
 description: "Quantum AI (QAI) and Quantum Computing Lab Literature."
@@ -7,6 +6,7 @@ categories: [quantum, AI]
 tags: [AI, QAI, Quantum_Computing]
 author: Damir Cavar
 ---
+# Literature
 
 Created: [Damir Cavar], 2026-10-02
 
