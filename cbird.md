@@ -26,6 +26,8 @@ Last change: [Damir Cavar], 2026-12-15
 
 CBIRD is a hybrid complex-valued language model based on the core BERT architecture. It implements complex-valued transformers, tensors, and attention heads. The trained embeddings and models are compatible with classical GPU-based computing environments, as well as with quantum computers.
 
+We presented the tutorial on complex-valued transformer models like CBIRD at the [IEEE QAI 2026](https://attend.ieee.org/qai-2026/). There is an open [GitHub repo](https://github.com/dcavar/qai-tutorial) with the slide decks and code for that tutorial.
+
 
 ### Objective <a name="Objective"></a>
 
