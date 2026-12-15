@@ -6,7 +6,6 @@ description: "Quantum AI (QAI) at the Quantum Computing Lab documentation and qu
 categories: [quantum, AI]
 tags: [AI, QAI, Quantum_Computing]
 author: Damir Cavar
-image: /assets/img/cover.png
 ---
 
 # Quantum AI (QAI) at the Quantum Computing Lab

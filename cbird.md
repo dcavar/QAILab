@@ -6,7 +6,6 @@ description: "Quantum AI (QAI) at the Quantum Computing Lab project CBIRD: Compl
 categories: [quantum, AI, project]
 tags: [AI, QAI, Quantum_Computing, Complex-valued_Transformer]
 author: Damir Cavar
-image: /assets/img/cover.png
 ---
 
 # CBIRD: Complex Bidirectional Inducer for Representation Dynamics

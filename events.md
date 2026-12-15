@@ -1,4 +1,4 @@
-# Events <a name="Events"></a>
+# Events
 
 - Join us at the [Quantum AI 2026 Conference Preparation](https://qnlp.ai/) this August, 2026!
 - There was a [news article about the Quantum NLP Study Group](https://news.iu.edu/live/news/37695-iu-led-research-project-aims-to-improve)

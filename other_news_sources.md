@@ -6,7 +6,6 @@ description: "Quantum AI (QAI) at the Quantum Computing Lab other news sources."
 categories: [quantum, AI]
 tags: [AI, QAI, Quantum_Computing, News]
 author: Damir Cavar
-image: /assets/img/cover.png
 ---
 
 # Other News Sources
