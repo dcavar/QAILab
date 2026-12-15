@@ -135,6 +135,7 @@ At [Indiana University](https://www.indiana.edu/):
 - [Wolfram Quantum Framework] - omputation framework for quantum circuits and other finite-dimensional quantum systems, Wolfram Language
 - [qrisp] - The next generation of quantum algorithm development (including seamless integration of [JAX])
 - [PennyLane] - The definitive open-source Python framework for quantum programming. Built by researchers, for research.
+- [OpenQSE] - Open QHPC Software Ecosystem
 
 
 ## Tutorials <a name="tutorials"></a>
@@ -236,5 +237,5 @@ At [Indiana University](https://www.indiana.edu/):
 [qrisp]: https://qrisp.eu/index.html "Qrisp"
 [JAX]: https://docs.jax.dev/en/latest/ "JAX"
 [PennyLane]: https://www.pennylane.ai "PennyLane"
-
+[OpenQSE]: https://openqse.org "OpenQSE"
 
