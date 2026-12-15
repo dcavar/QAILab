@@ -13,7 +13,7 @@
 | [James Bryan Graves](https://jamesbryangraves.com/) | [Jiaqi (Adam) Huang](https://sites.google.com/view/jiaqihuang) |
 | [Kumar Koushik, Telaprolu](https://www.linkedin.com/in/telaprolu-kumarkoushik/) | [Akriti Kumari](https://www.linkedin.com/in/akriti-kumari-321362218/) |
 | [Dr. Nicholas LaRacuente](https://www.linkedin.com/in/nicklaracuente/) | [Koushik Reddy Parukola](https://www.linkedin.com/in/koushik-reddy-parukola/) |
-| [Rong Zheng](https://psych.indiana.edu/directory/graduate-students/zheng-rong.html) | [Ayomide Jeje](https://www.linkedin.com/in/ayomide-jeje-7a4995266/) |
+| [Rong Zheng](https://psych.iu.edu/directory/graduate-students/zheng-rong.html) | [Ayomide Jeje](https://www.linkedin.com/in/ayomide-jeje-7a4995266/) |
 | [Pete William Sullivan](https://www.linkedin.com/in/pete-sullivan-402b0b25a/) | |
 
 

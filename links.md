@@ -14,7 +14,7 @@
 - [QSEc - Quantum Science and Engineering Center at IU](https://qsec.sitehost.iu.edu/)
 - [Quantum at Oak Ridge National Laboratory](https://www.ornl.gov/quantum) ([Quantum@ORNL](https://www.ornl.gov/quantum))
 - [Quantum Information Science at IU](https://qis.iu.edu/index.html) ([QIS](https://qis.iu.edu/index.html))
-- [QuTE](https://beinvolved.indiana.edu/organization/qute) - [Quantum Technologies for Everyone](https://beinvolved.indiana.edu/organization/qute) student club at IUB
+- [QuTE](https://beinvolved.iu.edu/organization/qute) - [Quantum Technologies for Everyone](https://beinvolved.iu.edu/organization/qute) student club at IUB
 
 
 # Government Links
