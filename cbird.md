@@ -9,7 +9,6 @@ author: Damir Cavar
 
 Created: [Damir Cavar], 2026-02-17
 
-Last change: [Damir Cavar], 2026-12-15
 
 ## TOC
 

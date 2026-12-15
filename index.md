@@ -9,8 +9,6 @@ author: Damir Cavar
 
 Created: [Damir Cavar], 2023-06-12
 
-Last change: [Damir Cavar], 2026-12-15
-
 
 The Quantum AI Lab is located at [Indiana University at Bloomington](https://iu.edu/). While it is mainly a local group of students and researchers with a strong interest in Quantum Computing and [AI] here in Indiana, it maintains connections with colleagues across the country and globally.
 

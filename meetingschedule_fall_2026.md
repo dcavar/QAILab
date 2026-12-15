@@ -1,8 +1,13 @@
-## Schedule of Meetings during Summer 2026
+---
+title: "Schedule of Meetings during Fall 2026"
+date: 2025-05-19 11:00:00 -0500
+description: "Quantum AI (QAI) at the Quantum Computing Lab Schedule of Meetings during Fall 2026."
+categories: [quantum, AI]
+tags: [AI, QAI, Quantum_Computing, Schedule, 2026]
+author: Damir Cavar
+---
 
 Created: [Damir Cavar], 2026-12-15
-
-Last change: [Damir Cavar], 2026-12-15
 
 
 The topics to discuss, papers to read, or presentations to listen to during the Fall of 2026:

@@ -1,4 +1,11 @@
-# Most Recent
+---
+title: "Most Recent"
+date: 2026-12-15 11:00:00 -0500
+description: "Quantum AI (QAI) at the Quantum Computing Lab Most Recent."
+categories: [quantum, AI]
+tags: [AI, QAI, Quantum_Computing, News]
+author: Damir Cavar
+---
 
 - [Cavar, D.], James Bryan Graves, Shane Sparks, Koushik Reddy Parukola (2025) Hybrid Classical Quantum Embeddings for NLP and AI using Hamiltonians. IEEE Quantum Week 2025, September 2025, Albuquerque, New Mexico. ([poster](/pubs/IEEE_Quantum_Embedding_Poster_Hamiltonian_2025.pdf))
 - [Cavar, D.], Billy Dickson, James Bryan Graves, Shane A. Sparks, Koushik Reddy Parukola (2025) The Natural Language Qu Kit - NLQK for Quantum NLP and AI. Unpublished. ([poster](/pubs/NLQK_Poster_August_2025.pdf))
