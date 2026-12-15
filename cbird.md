@@ -1,17 +1,33 @@
+---
+layout: post
+title: "CBIRD: Complex Bidirectional Inducer for Representation Dynamics"
+date: 2026-12-15 11:00:00 -0500
+description: "Quantum AI (QAI) at the Quantum Computing Lab project CBIRD: Complex Bidirectional Inducer for Representation Dynamics."
+categories: [quantum, AI, project]
+tags: [AI, QAI, Quantum_Computing, Complex-valued_Transformer]
+author: Damir Cavar
+image: /assets/img/cover.png
+---
+
 # CBIRD: Complex Bidirectional Inducer for Representation Dynamics
 
 Created: [Damir Cavar], 2026-02-17
 
 Last change: [Damir Cavar], 2026-12-15
 
+## TOC
+
+- [Overview](#Overview)
+- [Objective](#Objective)
+- [Presentations](#Presentations)
 
 
-## Overview
+## Overview <a name="Overview"></a>
 
 CBIRD is a hybrid complex-valued language model based on the core BERT architecture. It implements complex-valued transformers, tensors, and attention heads. The trained embeddings and models are compatible with classical GPU-based computing environments, as well as with quantum computers.
 
 
-### Objective
+### Objective <a name="Objective"></a>
 
 - Create complex-valued neural architectures (and advanced libraries that overcome the limitations of PyTorch and similar libraries)
 - Reduce model size, required data, and training effort while improving the expressivity of AI models
@@ -23,8 +39,7 @@ CBIRD is a hybrid complex-valued language model based on the core BERT architect
   - Robotics and control
 
 
-
-## Presentations
+## Presentations <a name="Presentations"></a>
 
 - Cavar, D. (11/06/2026) *Beyond Real-Valued AI: Complex-Valued Transformers for Hybrid Classical–Quantum Computing CBIRD: Complex Bidirectional Inducer for Representation Dynamics*, talk at the Computer Science Colloquium, [Luddy School](https://luddy.iu.edu/index.html), IUB, 3pm at Dorsey Auditorium, Luddy Hall 1106.
 - Cavar, D., Daniel Quigley, Sam Gray Miller (2026) Quantum Computing with AI Embeddings and Training of Hybrid Classical/Quantum AI Models (MLMs and LLMs). Tutorial at the [2026 IEEE 2nd International Conference on Quantum Artificial Intelligence](https://attend.ieee.org/qai-2026/) ([QAI](https://attend.ieee.org/qai-2026/)) in Nottingham, UK.
