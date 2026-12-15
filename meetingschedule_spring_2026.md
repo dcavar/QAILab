@@ -1,4 +1,5 @@
 ---
+layout: post
 title: "Schedule of Meetings during Spring 2026"
 date: 2026-05-28 11:00:00 -0500
 description: "Quantum AI (QAI) at the Quantum Computing Lab Schedule of Meetings during Spring 2026."

@@ -1,4 +1,5 @@
 ---
+layout: post
 title: "Jobs and Internships"
 date: 2026-12-15 11:00:00 -0500
 description: "Quantum AI (QAI) and Quantum Computing Lab Jobs and Internships."

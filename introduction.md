@@ -1,4 +1,5 @@
 ---
+layout: post
 title: "Introduction"
 date: 2026-12-15 11:00:00 -0500
 description: "Quantum AI (QAI) at the Quantum Computing Lab Introduction."
