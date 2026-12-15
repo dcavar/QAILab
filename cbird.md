@@ -8,8 +8,6 @@ tags: [AI, QAI, Quantum_Computing, Complex-valued_Transformer]
 author: Damir Cavar
 ---
 
-# CBIRD: Complex Bidirectional Inducer for Representation Dynamics
-
 Created: [Damir Cavar], 2026-02-17
 
 Last change: [Damir Cavar], 2026-12-15
