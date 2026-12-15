@@ -6,6 +6,7 @@ categories: [quantum, AI]
 tags: [AI, QAI, Quantum_Computing]
 author: Damir Cavar
 ---
+# Quantum AI (QAI) at the Quantum Computing Lab
 
 Created: [Damir Cavar], 2023-06-12
 
