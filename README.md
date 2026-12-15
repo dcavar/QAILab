@@ -160,10 +160,8 @@ Relevant literature from Cognitive Science and Psychology:
 
 - [Qiskit] - Open-Source Quantum Development
 - [Wolfram Quantum Framework] - omputation framework for quantum circuits and other finite-dimensional quantum systems, Wolfram Language
-- [lambeq], Python library for experimental Quantum Natural Language Processing (QNLP)
-- [tket], a quantum SDK
-    - [pytket], a quantum computing toolkit and optimizing compiler by Quantinuum
-    - [pytket-extensions], extension modules for [pytket]
+- [qrisp] - The next generation of quantum algorithm development (including seamless integration of [JAX])
+- [PennyLane] - The definitive open-source Python framework for quantum programming. Built by researchers, for research.
 
 
 ## Tutorials <a name="tutorials"></a>
@@ -262,3 +260,8 @@ Relevant literature from Cognitive Science and Psychology:
 [Qiskit]: https://qiskit.org/ "Qiskit"
 [lambeq]: https://cqcl.github.io/lambeq/ "Lambeq"
 [Wolfram Quantum Framework]: https://www.wolfram.com/quantum-computation-framework/ "Wolfram Quantum Framework"
+[qrisp]: https://qrisp.eu/index.html "Qrisp"
+[JAX]: https://docs.jax.dev/en/latest/ "JAX"
+[PennyLane]: https://www.pennylane.ai "PennyLane"
+
+
