@@ -1,4 +1,12 @@
-# Tools and Technologies
+---
+title: "Tools and Technologies"
+date: 2026-12-15 11:00:00 -0500
+description: "Quantum AI (QAI) at the Quantum Computing Lab Tools and Technologies."
+categories: [quantum, AI]
+tags: [AI, QAI, Quantum_Computing, Tools, Technologies]
+author: Damir Cavar
+---
+
 
 - [Qiskit] - Open-Source Quantum Development
 - [Wolfram Quantum Framework] - omputation framework for quantum circuits and other finite-dimensional quantum systems, Wolfram Language
