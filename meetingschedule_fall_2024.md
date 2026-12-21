@@ -1,8 +1,14 @@
-## Schedule of Meetings during Fall 2024
+---
+title: "Schedule of Meetings during Fall 2024"
+date: 2025-01-12 11:00:00 -0500
+description: "Quantum AI (QAI) at the Quantum Computing Lab Schedule of Meetings during Fall 2024."
+categories: [quantum, AI]
+tags: [AI, QAI, Quantum_Computing, Schedule, 2024]
+author: Damir Cavar
+---
+# Schedule of Meetings during Fall 2024
 
 Created: [Damir Cavar], 2025-01-12
-
-Last change: [Damir Cavar], 2025-01-12
 
 
 
@@ -25,19 +31,19 @@ The topics discussed, papers read, and presentations by guest speakers during th
 | ---------- | --------- |
 | 10/11/2024 | [Nicholas LaRacuente](https://sites.google.com/iu.edu/nicholas-laracuente) (IU, Luddy, CS) "Mirages of Complex and Random Quantum States" |
 | ---------- | --------- |
-| 10/18/2024 | [Amr Sabry](https://amr-sabry.luddy.indiana.edu/)  (IU, Luddy, CS) "Programming, the Quantum Way"     |
+| 10/18/2024 | [Amr Sabry](https://amr-sabry.luddy.iu.edu/)  (IU, Luddy, CS) "Programming, the Quantum Way"     |
 | ---------- | --------- |
 | 10/25/2024 | Work meeting, research and literature discussion. |
 | ---------- | --------- |
 | ...        | Research and Discussion       |
 | ---------- | --------- |
-| 11/08/2024 | [Mohsen Heidari Khoozani](https://luddy.indiana.edu/contact/profile/index.html?Mohsen_Heidari) (IU, Luddy, CS) "Quantum Learning: Foundations and Challenges" |
+| 11/08/2024 | [Mohsen Heidari Khoozani](https://luddy.iu.edu/contact/profile/index.html?Mohsen_Heidari) (IU, Luddy, CS) "Quantum Learning: Foundations and Challenges" |
 | ---------- | --------- |
 | ...        | Research and Discussion       |
 | ---------- | --------- |
 | 12/05/2024 | [Alessandro Luongo](https://luongo.pro/) ([Center for Quantum Technologies](https://www.quantumlah.org/) ([CQT](https://www.quantumlah.org/)), [National University of Singapore](https://nus.edu.sg/)) "Quantum algorithms for spectral sums" |
 | ---------- | --------- |
-| 12/06/2024 | [Jerome Busemeyer](https://psych.indiana.edu/directory/faculty/busemeyer-jerome.html) (IU, Psychology, CogSci)  "Quantum information processing modeling of human judgmental heuristics" |
+| 12/06/2024 | [Jerome Busemeyer](https://psych.iu.edu/directory/faculty/busemeyer-jerome.html) (IU, Psychology, CogSci)  "Quantum information processing modeling of human judgmental heuristics" |
 | ---------- | --------- |
 | 12/13/2024 | Reading, Discussion, Implementation: "[Approximate complex amplitude encoding algorithm and its application to data classification problems](https://arxiv.org/abs/2211.13039)" |
 | ---------- | --------- |

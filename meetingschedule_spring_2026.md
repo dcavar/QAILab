@@ -1,9 +1,14 @@
-## Schedule of Meetings during Spring 2026
+---
+title: "Schedule of Meetings during Spring 2026"
+date: 2026-05-28 11:00:00 -0500
+description: "Quantum AI (QAI) at the Quantum Computing Lab Schedule of Meetings during Spring 2026."
+categories: [quantum, AI]
+tags: [AI, QAI, Quantum_Computing, Schedule, 2026]
+author: Damir Cavar
+---
+# Schedule of Meetings during Spring 2026
 
 Created: [Damir Cavar], 2026-05-28
-
-Last change: [Damir Cavar], 2026-05-28
-
 
 
 

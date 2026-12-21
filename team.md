@@ -1,3 +1,12 @@
+---
+title: "Quantum Computing Lab Team"
+date: 2026-12-15 11:00:00 -0500
+description: "Quantum AI (QAI) at the Quantum Computing Lab Quantum Computing Lab Team."
+categories: [quantum, AI]
+tags: [AI, QAI, Quantum_Computing, Team]
+author: Damir Cavar
+---
+
 # Quantum Computing Lab Team
 
 | ------| ------- |
@@ -13,7 +22,7 @@
 | [James Bryan Graves](https://jamesbryangraves.com/) | [Jiaqi (Adam) Huang](https://sites.google.com/view/jiaqihuang) |
 | [Kumar Koushik, Telaprolu](https://www.linkedin.com/in/telaprolu-kumarkoushik/) | [Akriti Kumari](https://www.linkedin.com/in/akriti-kumari-321362218/) |
 | [Dr. Nicholas LaRacuente](https://www.linkedin.com/in/nicklaracuente/) | [Koushik Reddy Parukola](https://www.linkedin.com/in/koushik-reddy-parukola/) |
-| [Rong Zheng](https://psych.indiana.edu/directory/graduate-students/zheng-rong.html) | [Ayomide Jeje](https://www.linkedin.com/in/ayomide-jeje-7a4995266/) |
+| [Rong Zheng](https://psych.iu.edu/directory/graduate-students/zheng-rong.html) | [Ayomide Jeje](https://www.linkedin.com/in/ayomide-jeje-7a4995266/) |
 | [Pete William Sullivan](https://www.linkedin.com/in/pete-sullivan-402b0b25a/) | |
 
 

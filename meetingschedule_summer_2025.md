@@ -1,10 +1,15 @@
-## Schedule of Meetings during Summer 2025
+---
+title: "Schedule of Meetings during Summer 2025"
+date: 2025-08-13 11:00:00 -0500
+description: "Quantum AI (QAI) at the Quantum Computing Lab Schedule of Meetings during Summer 2025."
+categories: [quantum, AI]
+tags: [AI, QAI, Quantum_Computing, Schedule, 2025]
+author: Damir Cavar
+---
+# Schedule of Meetings during Summer 2025
 
 Created: [Damir Cavar], 2025-05-19
 
-Last change: [Damir Cavar], 2025-08-13
-
-=
 
 The topics discussed, papers read, and presentations by guest speakers during the Summer 2025 meetings:
 
