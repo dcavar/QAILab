@@ -58,4 +58,5 @@ This design does not remove the need to reason about quantum algorithms, resourc
 
 The [Qrisp](https://qrisp.eu/) framework was presented in the paper [“Qrisp: A Framework for Compilable High-Level Programming of Gate-Based Quantum Computers”](https://arxiv.org/abs/2406.14792). The [official documentation](https://qrisp.eu/) includes installation instructions, examples, and tutorials, and the source code is maintained in the [Eclipse Qrisp repository](https://github.com/eclipse-qrisp/Qrisp).
 
+
 [Damir Cavar](https://damir.cavar.me/)
