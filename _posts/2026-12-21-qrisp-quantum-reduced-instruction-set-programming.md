@@ -7,6 +7,9 @@ tags: [quantum_programming, qrisp, quantum_computing]
 excerpt: "Qrisp is a Python framework for expressing quantum algorithms with typed quantum variables and structured operations, then compiling them into circuits for simulators and quantum hardware."
 ---
 
+Thanks to [Gemini](https://gemini.google.com/) for search and summary support!
+
+
 Our colleagues from Germany pointed us to [Qrisp](https://qrisp.eu/) when we met at the [IEEE QAI 2026](https://attend.ieee.org/qai-2026/) conference. This is a highly interesting framework and environment. Here is a brief introduction to what it is.
 
 - [Qrisp homepage](https://qrisp.eu/index.html)
