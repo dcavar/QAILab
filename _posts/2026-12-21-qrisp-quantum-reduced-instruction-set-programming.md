@@ -2,7 +2,7 @@
 layout: post
 title: "Qrisp: Quantum Reduced Instruction Set Programming"
 date: 2026-12-21
-author: Damir Cavar and Quantum Computing Lab
+author: Damir Cavar
 tags: [quantum_programming, qrisp, quantum_computing]
 excerpt: "Qrisp is a Python framework for expressing quantum algorithms with typed quantum variables and structured operations, then compiling them into circuits for simulators and quantum hardware."
 ---
