@@ -40,7 +40,7 @@ print(qbool.get_measurement())
 The Hadamard gate puts the qubit represented by `qbool` into an equal superposition of zero and one. Measurement samples that state, so repeated runs can return either outcome. The code is still describing quantum operations; [Qrisp](https://qrisp.eu/)’s abstraction makes the register and measurement explicit without requiring manual construction of each circuit object.
 
 
-## Abstractions, compilation, and portability
+## Abstractions, Compilation, and Portability
 
 [Qrisp](https://qrisp.eu/) includes structured control flow and quantum arithmetic, and it can manage temporary quantum values through mechanisms such as automatic uncomputation. Uncomputation reverses operations that created intermediate values, clearing ancilla qubits while preserving the intended computation. This matters because quantum operations must respect reversibility, and extra qubits and gates affect the resources an algorithm needs.
 
@@ -49,7 +49,7 @@ The framework compiles [Qrisp](https://qrisp.eu/) programs to quantum circuits. 
 This design does not remove the need to reason about quantum algorithms, resource costs, or hardware constraints. A high-level program still has to compile into operations that a target device can execute, and circuit depth, qubit count, connectivity, and noise remain important. The benefit is that algorithm structure can be expressed in Python while the framework performs much of the translation to circuit form.
 
 
-## A framework for algorithm development
+## A Framework for Algorithm Development
 
 [Qrisp](https://qrisp.eu/) is useful to explore as a programming model: it treats quantum registers more like typed values and functions than raw collections of gates. That can make algorithms easier to read and organize, while compilation provides a route to lower-level circuits for further inspection and execution.
 
