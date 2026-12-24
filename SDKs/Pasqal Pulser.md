@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, pasqal, neutral_atoms, pulse_control, analog_quan
 excerpt: "Pulser is Pasqal's open-source Python library for designing, simulating, and executing pulse sequences on programmable arrays of neutral atoms."
 ---
 
+# Pasqal Pulser
+
 ## Contents
 
 - [Core Programming Model & Capabilities](#core-programming-model--capabilities)

@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, photonic_quantum_computing, quantum_simulation, p
 excerpt: "Piquasso is an open-source Python and C++ library for simulating photonic quantum computers, developed by the Budapest Quantum Computing Group."
 ---
 
+# Piquasso
+
 ## Contents
 
 - [What It Is For](#what-it-is-for)

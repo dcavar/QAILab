@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, xanadu, pennylane, quantum_machine_learning, diff
 excerpt: "PennyLane is Xanadu's open-source Python framework for quantum programming, resource estimation, and quantum machine learning, with a 2.0 beta aimed at fault-tolerant quantum computing."
 ---
 
+# PennyLane
+
 ## Contents
 
 - [PennyLane Classic (v0.45.1) vs. PennyLane 2.0.0 Beta](#pennylane-classic-v0451-vs-pennylane-200-beta)

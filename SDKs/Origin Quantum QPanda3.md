@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, origin_quantum, qpanda, superconducting_qubits, c
 excerpt: "QPanda3 is Origin Quantum's programming framework, with a C++ core and Python bindings, and the route to its superconducting processors, including Origin Wukong."
 ---
 
+# Origin Quantum QPanda3
+
 ## Contents
 
 - [What It Is For](#what-it-is-for)
