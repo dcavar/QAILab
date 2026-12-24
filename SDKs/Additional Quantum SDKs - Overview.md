@@ -6,6 +6,9 @@ tags: [quantum_computing, sdk, overview, quantum_software]
 excerpt: "An index of additional quantum SDKs, from vendor stacks and photonics to machine learning, compilation, and simulation, with the status of each as checked in December 2026."
 ---
 
+# Additional Quantum SDKs - Overview
+
+
 ## Contents
 
 - [Vendor and Full-Stack SDKs](#vendor-and-full-stack-sdks)

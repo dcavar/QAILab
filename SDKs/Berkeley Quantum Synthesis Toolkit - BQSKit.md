@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, quantum_compiler, circuit_synthesis, circuit_opti
 excerpt: "BQSKit is Berkeley Lab's open-source quantum compiler, which uses numerical synthesis and circuit instantiation to target any gate set and hardware topology."
 ---
 
+# Berkeley Quantum Synthesis Toolkit - BQSKit
+
 ## Contents
 
 - [Core Architecture & Capabilities](#core-architecture--capabilities)
