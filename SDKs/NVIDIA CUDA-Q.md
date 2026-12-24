@@ -8,6 +8,11 @@ excerpt: "NVIDIA CUDA-Q is an open-source platform for hybrid quantum-classical 
 
 # NVIDIA CUDA-Q
 
+Created by: [Damir Cavar](https://damir.cavar.me/)
+
+This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).
+
+
 ## Contents
 
 - [Core Architecture & Capabilities](#core-architecture--capabilities)
@@ -207,6 +212,3 @@ Rather than being strictly mutually exclusive, these three stacks operate at dif
 See also: [SDKs](/SDKs/)
 
 
-[Damir Cavar](https://damir.cavar.me/)
-
-This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).

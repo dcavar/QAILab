@@ -8,6 +8,11 @@ excerpt: "Cirq is Google's open-source Python framework for building, optimizing
 
 # Google Cirq
 
+Created by: [Damir Cavar](https://damir.cavar.me/)
+
+This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).
+
+
 ## Contents
 
 - [Core Ecosystem Stack](#core-ecosystem-stack)
@@ -76,6 +81,3 @@ Rather than a single monolithic package, [Google Quantum AI](https://quantumai.g
 See also: [SDKs](/SDKs/)
 
 
-[Damir Cavar](https://damir.cavar.me/)
-
-This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).

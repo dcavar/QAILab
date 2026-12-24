@@ -8,6 +8,12 @@ excerpt: "Quantinuum's open-source stack pairs TKET, for hardware-agnostic circu
 
 # Quantinuum TKET and Guppy
 
+
+Created by: [Damir Cavar](https://damir.cavar.me/)
+
+This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).
+
+
 ## Contents
 
 - [Core Components of Quantinuum's Software Stack](#core-components-of-quantinuums-software-stack)
@@ -84,6 +90,3 @@ While `pytket` has long served as [Quantinuum](https://www.quantinuum.com/)'s ci
 See also: [SDKs](/SDKs/)
 
 
-[Damir Cavar](https://damir.cavar.me/)
-
-This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).

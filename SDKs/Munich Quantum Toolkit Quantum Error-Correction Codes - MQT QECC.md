@@ -8,6 +8,11 @@ excerpt: "MQT QECC is the Munich Quantum Toolkit's open-source Python library fo
 
 # Munich Quantum Toolkit Quantum Error-Correction Codes - MQT QECC
 
+Created by: [Damir Cavar](https://damir.cavar.me/)
+
+This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).
+
+
 ## Contents
 
 - [Core Submodules & Capabilities](#core-submodules--capabilities)
@@ -74,6 +79,3 @@ uv pip install mqt.qecc
 See also: [SDKs](/SDKs/)
 
 
-[Damir Cavar](https://damir.cavar.me/)
-
-This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).

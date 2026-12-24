@@ -8,6 +8,11 @@ excerpt: "An overview of quantum SDKs and platforms, both current and outdated, 
 
 # Quantum SDKs and Platforms
 
+Created by: [Damir Cavar](https://damir.cavar.me/)
+
+This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).
+
+
 ## Contents
 
 - [Key Additional SDKs & Platforms to Consider](#key-additional-sdks--platforms-to-consider)
@@ -209,6 +214,3 @@ Projects without a note of their own share [Legacy and Dormant Quantum SDKs](/SD
 For narrower tools without their own note, see [Additional Quantum SDKs - Overview](/SDKs/Additional%20Quantum%20SDKs%20-%20Overview).
 
 
-[Damir Cavar](https://damir.cavar.me/)
-
-This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).

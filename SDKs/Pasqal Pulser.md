@@ -8,6 +8,11 @@ excerpt: "Pulser is Pasqal's open-source Python library for designing, simulatin
 
 # Pasqal Pulser
 
+Created by: [Damir Cavar](https://damir.cavar.me/)
+
+This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).
+
+
 ## Contents
 
 - [Core Programming Model & Capabilities](#core-programming-model--capabilities)
@@ -125,6 +130,3 @@ print(results.sample_final_state(N_samples=1000))
 See also: [SDKs](/SDKs/)
 
 
-[Damir Cavar](https://damir.cavar.me/)
-
-This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).

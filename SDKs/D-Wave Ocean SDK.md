@@ -8,6 +8,11 @@ excerpt: "The D-Wave Ocean SDK is an open-source suite of tools for formulating 
 
 # D-Wave Ocean SDK
 
+Created by: [Damir Cavar](https://damir.cavar.me/)
+
+This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).
+
+
 ## Contents
 
 - [Core Packages in the Ocean Stack](#core-packages-in-the-ocean-stack)
@@ -100,6 +105,3 @@ qpu_samples = qpu_sampler.sample(bqm, num_reads=100)
 See also: [SDKs](/SDKs/)
 
 
-[Damir Cavar](https://damir.cavar.me/)
-
-This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).

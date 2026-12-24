@@ -8,6 +8,11 @@ excerpt: "MindQuantum is a hybrid quantum-classical framework from the MindSpore
 
 # MindSpore MindQuantum
 
+Created by: [Damir Cavar](https://damir.cavar.me/)
+
+This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).
+
+
 ## Contents
 
 - [What It Is For](#what-it-is-for)
@@ -77,6 +82,3 @@ Output (run with 0.13.0): `0.8776` and `-0.4794`, which are cos(0.5) and -sin(0.
 See also: [SDKs](/SDKs/), [Additional Quantum SDKs - Overview](/SDKs/Additional%20Quantum%20SDKs%20-%20Overview)
 
 
-[Damir Cavar](https://damir.cavar.me/)
-
-This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).

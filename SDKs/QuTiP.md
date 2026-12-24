@@ -8,6 +8,12 @@ excerpt: "QuTiP, the Quantum Toolbox in Python, is the standard open-source libr
 
 # QuTiP
 
+
+Created by: [Damir Cavar](https://damir.cavar.me/)
+
+This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).
+
+
 ## Contents
 
 - [What It Is For](#what-it-is-for)
@@ -87,6 +93,3 @@ Output (run with 5.4.0): `[1.  0.947  0.834  0.668  0.461]`, rounded.
 See also: [SDKs](/SDKs/), [Additional Quantum SDKs - Overview](/SDKs/Additional%20Quantum%20SDKs%20-%20Overview)
 
 
-[Damir Cavar](https://damir.cavar.me/)
-
-This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).

@@ -8,6 +8,11 @@ excerpt: "The Microsoft Quantum Development Kit is an open-source toolkit built 
 
 # Microsoft Quantum Development Kit - QDK
 
+Created by: [Damir Cavar](https://damir.cavar.me/)
+
+This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).
+
+
 ## Contents
 
 - [Core Components of the Microsoft QDK](#core-components-of-the-microsoft-qdk)
@@ -105,6 +110,3 @@ pip install --upgrade "qdk[qre,qiskit,azure]"
 See also: [SDKs](/SDKs/)
 
 
-[Damir Cavar](https://damir.cavar.me/)
-
-This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).

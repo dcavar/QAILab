@@ -8,6 +8,11 @@ excerpt: "An overview of QUA, LabOne Q, and the Qblox tools: SDKs from the maker
 
 # Pulse-Level Control SDKs - QUA, LabOne Q and Qblox
 
+Created by: [Damir Cavar](https://damir.cavar.me/)
+
+This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).
+
+
 ## Contents
 
 - [The Pipeline](#the-pipeline)
@@ -101,6 +106,3 @@ LabOne Q describes experiments as sections of pulses on named signals, then comp
 See also: [SDKs](/SDKs/), [Additional Quantum SDKs - Overview](/SDKs/Additional%20Quantum%20SDKs%20-%20Overview)
 
 
-[Damir Cavar](https://damir.cavar.me/)
-
-This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).

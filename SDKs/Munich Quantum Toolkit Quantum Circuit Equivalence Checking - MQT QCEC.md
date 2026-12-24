@@ -8,6 +8,11 @@ excerpt: "MQT QCEC is the Munich Quantum Toolkit's library for verifying that tw
 
 # Munich Quantum Toolkit Quantum Circuit Equivalence Checking - MQT QCEC
 
+Created by: [Damir Cavar](https://damir.cavar.me/)
+
+This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).
+
+
 ## Contents
 
 - [Checking Engines & Modes](#checking-engines--modes)
@@ -92,6 +97,3 @@ print(result.equivalence)
 See also: [SDKs](/SDKs/)
 
 
-[Damir Cavar](https://damir.cavar.me/)
-
-This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).

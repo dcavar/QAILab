@@ -8,6 +8,11 @@ excerpt: "Eclipse Qrisp is an open-source Python framework for writing quantum a
 
 # Eclipse Qrisp
 
+Created by: [Damir Cavar](https://damir.cavar.me/)
+
+This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).
+
+
 ## Contents
 
 - [The Idea](#the-idea)
@@ -211,6 +216,3 @@ The 20-bit version is counted without being simulated: 1,300 `t`, 1,300 `t_dg` a
 See also: [SDKs](/SDKs/), Eclipse Qrisp Web Clip
 
 
-[Damir Cavar](https://damir.cavar.me/)
-
-This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).

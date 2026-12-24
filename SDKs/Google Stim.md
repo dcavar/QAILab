@@ -8,6 +8,11 @@ excerpt: "Stim is Google's high-speed simulator for Clifford stabilizer circuits
 
 # Google Stim
 
+Created by: [Damir Cavar](https://damir.cavar.me/)
+
+This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).
+
+
 ## Contents
 
 - [Google Stim: High-Throughput QEC Simulation](#google-stim-high-throughput-qec-simulation)
@@ -83,6 +88,3 @@ When hardware relies on analog Hamiltonian evolution, reconfigurable optical twe
 See also: [SDKs](/SDKs/)
 
 
-[Damir Cavar](https://damir.cavar.me/)
-
-This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).

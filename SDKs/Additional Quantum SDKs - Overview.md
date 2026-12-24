@@ -8,6 +8,10 @@ excerpt: "An index of additional quantum SDKs, from vendor stacks and photonics 
 
 # Additional Quantum SDKs - Overview
 
+Created by: [Damir Cavar](https://damir.cavar.me/)
+
+This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).
+
 
 ## Contents
 
@@ -124,6 +128,3 @@ These are narrower tools rather than general SDKs:
 | Train circuits with [JAX](https://docs.jax.dev/) | [TensorCircuit-NG](/SDKs/TensorCircuit-NG) |
 
 
-[Damir Cavar](https://damir.cavar.me/)
-
-This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).

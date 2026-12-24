@@ -8,6 +8,11 @@ excerpt: "BQSKit is Berkeley Lab's open-source quantum compiler, which uses nume
 
 # Berkeley Quantum Synthesis Toolkit - BQSKit
 
+Created by: [Damir Cavar](https://damir.cavar.me/)
+
+This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).
+
+
 ## Contents
 
 - [Core Architecture & Capabilities](#core-architecture--capabilities)
@@ -112,6 +117,3 @@ compiled.save("output.qasm")
 See also: [SDKs](/SDKs/)
 
 
-[Damir Cavar](https://damir.cavar.me/)
-
-This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).

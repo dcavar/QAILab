@@ -8,6 +8,11 @@ excerpt: "The Munich Quantum Toolkit is an open-source suite of quantum design a
 
 # Munich Quantum Toolkit - MQT
 
+Created by: [Damir Cavar](https://damir.cavar.me/)
+
+This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).
+
+
 ## Contents
 
 - [Backbone: MQT Core](#backbone-mqt-core)
@@ -89,6 +94,3 @@ For a full index and guides, see [The MQT Handbook](https://mqt.readthedocs.io/)
 See also: [SDKs](/SDKs/)
 
 
-[Damir Cavar](https://damir.cavar.me/)
-
-This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).

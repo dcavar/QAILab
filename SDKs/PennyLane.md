@@ -8,6 +8,11 @@ excerpt: "PennyLane is Xanadu's open-source Python framework for quantum program
 
 # PennyLane
 
+Created by: [Damir Cavar](https://damir.cavar.me/)
+
+This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).
+
+
 ## Contents
 
 - [PennyLane Classic (v0.45.1) vs. PennyLane 2.0.0 Beta](#pennylane-classic-v0451-vs-pennylane-200-beta)
@@ -94,6 +99,3 @@ python -m pip install --pre pennylane2
 See also: [SDKs](/SDKs/)
 
 
-[Damir Cavar](https://damir.cavar.me/)
-
-This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).

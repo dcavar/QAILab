@@ -8,6 +8,12 @@ excerpt: "Q-CTRL offers two products for noisy quantum hardware: Fire Opal suppr
 
 # Q-CTRL Fire Opal and Boulder Opal
 
+
+Created by: [Damir Cavar](https://damir.cavar.me/)
+
+This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).
+
+
 ## Contents
 
 - [The Pipeline](#the-pipeline)
@@ -97,6 +103,3 @@ Boulder Opal is used to characterize devices, optimize robust control pulses and
 See also: [SDKs](/SDKs/), [Additional Quantum SDKs - Overview](/SDKs/Additional%20Quantum%20SDKs%20-%20Overview)
 
 
-[Damir Cavar](https://damir.cavar.me/)
-
-This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).

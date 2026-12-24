@@ -8,6 +8,12 @@ excerpt: "Qiskit is IBM's open-source quantum computing SDK for building circuit
 
 # Qiskit
 
+
+Created by: [Damir Cavar](https://damir.cavar.me/)
+
+This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).
+
+
 ## Contents
 
 - [Qiskit 1.x vs. Qiskit 2.x (Current v2.6.3)](#qiskit-1x-vs-qiskit-2x-current-v263)
@@ -95,6 +101,3 @@ pip install -U "qiskit>=2.6.0"
 See also: [SDKs](/SDKs/)
 
 
-[Damir Cavar](https://damir.cavar.me/)
-
-This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).

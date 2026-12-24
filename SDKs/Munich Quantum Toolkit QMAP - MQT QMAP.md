@@ -8,6 +8,11 @@ excerpt: "MQT QMAP is the Munich Quantum Toolkit's library for compiling, mappin
 
 # Munich Quantum Toolkit QMAP - MQT QMAP
 
+Created by: [Damir Cavar](https://damir.cavar.me/)
+
+This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).
+
+
 ## Contents
 
 - [Core Capabilities](#core-capabilities)
@@ -85,6 +90,3 @@ opt_qc, _ = optimize_clifford(mapped_qc, heuristic=True)
 See also: [SDKs](/SDKs/)
 
 
-[Damir Cavar](https://damir.cavar.me/)
-
-This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).

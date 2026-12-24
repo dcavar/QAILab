@@ -8,6 +8,11 @@ excerpt: "A side-by-side comparison of Qiskit, Cirq, and PennyLane for circuit c
 
 # Comparison Qiskit - Cirq - PennyLane
 
+Created by: [Damir Cavar](https://damir.cavar.me/)
+
+This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).
+
+
 ## Contents
 
 - [Side-by-Side Comparison](#side-by-side-comparison)
@@ -70,6 +75,3 @@ For pure circuit compilation and hardware routing, [Qiskit](/SDKs/Qiskit) is the
 See also: [Qiskit](/SDKs/Qiskit), [Google Cirq](/SDKs/Google%20Cirq), [PennyLane](/SDKs/PennyLane), [SDKs](/SDKs/)
 
 
-[Damir Cavar](https://damir.cavar.me/)
-
-This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).

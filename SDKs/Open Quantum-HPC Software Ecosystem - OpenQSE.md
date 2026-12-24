@@ -8,6 +8,11 @@ excerpt: "openQSE is a community-driven initiative, led by Oak Ridge National La
 
 # Open Quantum-HPC Software Ecosystem - OpenQSE
 
+Created by: [Damir Cavar](https://damir.cavar.me/)
+
+This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).
+
+
 ## Contents
 
 - [Ecosystem Role: What openQSE Is (and Isn't)](#ecosystem-role-what-openqse-is-and-isnt)
@@ -81,6 +86,3 @@ Rather than building everything from scratch, [openQSE](https://openqse.org/) as
 See also: [SDKs](/SDKs/)
 
 
-[Damir Cavar](https://damir.cavar.me/)
-
-This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).

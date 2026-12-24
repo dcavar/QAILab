@@ -8,6 +8,11 @@ excerpt: "MQT DDSIM and MQT YAQS are the Munich Quantum Toolkit's main simulatio
 
 # Munich Quantum Toolkit Simulation Engines - MQT DDSIM and MQT YAQS
 
+Created by: [Damir Cavar](https://damir.cavar.me/)
+
+This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).
+
+
 ## Contents
 
 - [Side-by-Side Comparison](#side-by-side-comparison)
@@ -95,6 +100,3 @@ YAQS (pronounced "yaks") is built around **tensor jump / trajectory methods** fo
 See also: [SDKs](/SDKs/)
 
 
-[Damir Cavar](https://damir.cavar.me/)
-
-This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).

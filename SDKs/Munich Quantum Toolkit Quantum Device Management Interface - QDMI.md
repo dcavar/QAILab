@@ -8,6 +8,11 @@ excerpt: "QDMI is an open, vendor-neutral C interface that connects quantum comp
 
 # Munich Quantum Toolkit Quantum Device Management Interface - QDMI
 
+Created by: [Damir Cavar](https://damir.cavar.me/)
+
+This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).
+
+
 ## Contents
 
 - [Quantum Device Management Interface (MQSS / MQV)](#quantum-device-management-interface-mqss--mqv)
@@ -142,6 +147,3 @@ In supercomputing centers like LRZ, QDMI acts as the boundary layer between clas
 See also: [SDKs](/SDKs/)
 
 
-[Damir Cavar](https://damir.cavar.me/)
-
-This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).

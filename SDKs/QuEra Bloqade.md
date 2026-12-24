@@ -8,6 +8,12 @@ excerpt: "Bloqade is QuEra's open-source Python SDK for programming neutral-atom
 
 # QuEra Bloqade
 
+
+Created by: [Damir Cavar](https://damir.cavar.me/)
+
+This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).
+
+
 ## Contents
 
 - [Core Modules & Capabilities](#core-modules--capabilities)
@@ -117,6 +123,3 @@ samples = circuit.compile_detector_sampler().sample(shots=1000)
 See also: [SDKs](/SDKs/)
 
 
-[Damir Cavar](https://damir.cavar.me/)
-
-This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).

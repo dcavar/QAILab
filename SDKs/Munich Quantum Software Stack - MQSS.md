@@ -8,6 +8,11 @@ excerpt: "The Munich Quantum Software Stack is a modular, open-source ecosystem 
 
 # Munich Quantum Software Stack - MQSS
 
+Created by: [Damir Cavar](https://damir.cavar.me/)
+
+This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).
+
+
 ## Contents
 
 - [Core Layers & Projects](#core-layers--projects)
@@ -70,6 +75,3 @@ The [Munich Quantum Software Stack](https://www.munich-quantum-valley.de/researc
 See also: [SDKs](/SDKs/)
 
 
-[Damir Cavar](https://damir.cavar.me/)
-
-This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).

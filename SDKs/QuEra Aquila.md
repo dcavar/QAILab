@@ -8,6 +8,12 @@ excerpt: "QuEra Aquila is a 256-qubit neutral-atom quantum computer that runs an
 
 # QuEra Aquila
 
+
+Created by: [Damir Cavar](https://damir.cavar.me/)
+
+This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).
+
+
 ## Contents
 
 - [Hardware Specifications & Operating Limits](#hardware-specifications--operating-limits)
@@ -107,6 +113,3 @@ Instead of decomposing algorithms into gate circuits, you program Aquila by shap
 See also: [SDKs](/SDKs/)
 
 
-[Damir Cavar](https://damir.cavar.me/)
-
-This page was generated with the help of [Google Search](https://www.google.com/), [Google Gemini](https://gemini.google.com/), [Microsoft Copilot](https://copilot.microsoft.com/), and [Anthropic Claude](https://claude.ai/).
