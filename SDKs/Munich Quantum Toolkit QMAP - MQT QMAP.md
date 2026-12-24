@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, munich_quantum_toolkit, quantum_compiler, qubit_m
 excerpt: "MQT QMAP is the Munich Quantum Toolkit's library for compiling, mapping, and optimizing quantum circuits for superconducting, neutral-atom, and photonic hardware."
 ---
 
+# Munich Quantum Toolkit QMAP - MQT QMAP
+
 ## Contents
 
 - [Core Capabilities](#core-capabilities)

@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, munich_quantum_toolkit, circuit_verification, equ
 excerpt: "MQT QCEC is the Munich Quantum Toolkit's library for verifying that two quantum circuits, such as an original and its compiled version, implement the same behavior."
 ---
 
+# Munich Quantum Toolkit Quantum Circuit Equivalence Checking - MQT QCEC
+
 ## Contents
 
 - [Checking Engines & Modes](#checking-engines--modes)

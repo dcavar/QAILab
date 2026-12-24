@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, legacy, dormant, overview]
 excerpt: "A guide to quantum SDKs that still turn up in papers, courses, and tutorials but show little or no recent release activity, with suggestions for what to use instead."
 ---
 
+# Legacy and Dormant Quantum SDKs
+
 ## Contents
 
 - [ProjectQ](#projectq)

@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, quantinuum, qnlp, natural_language_processing, qu
 excerpt: "lambeq is Quantinuum's open-source Python toolkit for quantum natural language processing, turning sentences into trainable quantum circuits or tensor networks."
 ---
 
+# lambeq
+
 ## Contents
 
 - [The Idea](#the-idea)

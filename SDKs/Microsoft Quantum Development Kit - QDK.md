@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, microsoft, q_sharp, azure_quantum, resource_estim
 excerpt: "The Microsoft Quantum Development Kit is an open-source toolkit built around the Q# language for quantum programming, simulation, and resource estimation, with Azure Quantum providing access to partner hardware."
 ---
 
+# Microsoft Quantum Development Kit - QDK
+
 ## Contents
 
 - [Core Components of the Microsoft QDK](#core-components-of-the-microsoft-qdk)

@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, munich_quantum_toolkit, quantum_error_correction,
 excerpt: "MQT QECC is the Munich Quantum Toolkit's open-source Python library for designing, synthesizing, decoding, and compiling quantum error-correcting codes."
 ---
 
+# Munich Quantum Toolkit Quantum Error-Correction Codes - MQT QECC
+
 ## Contents
 
 - [Core Submodules & Capabilities](#core-submodules--capabilities)

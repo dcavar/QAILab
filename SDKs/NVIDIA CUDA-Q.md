@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, nvidia, cuda_q, gpu_acceleration, hybrid_computin
 excerpt: "NVIDIA CUDA-Q is an open-source platform for hybrid quantum-classical computing that brings GPUs, CPUs, and QPUs together in a single C++ or Python program."
 ---
 
+# NVIDIA CUDA-Q
+
 ## Contents
 
 - [Core Architecture & Capabilities](#core-architecture--capabilities)

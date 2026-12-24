@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, munich_quantum_toolkit, hardware_interface, hpc, 
 excerpt: "QDMI is an open, vendor-neutral C interface that connects quantum compilers, SDKs, runtimes, and HPC schedulers to quantum hardware, simulators, and cloud backends."
 ---
 
+# Munich Quantum Toolkit Quantum Device Management Interface - QDMI
+
 ## Contents
 
 - [Quantum Device Management Interface (MQSS / MQV)](#quantum-device-management-interface-mqss--mqv)

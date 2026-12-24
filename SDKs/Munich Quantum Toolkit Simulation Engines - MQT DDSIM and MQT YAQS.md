@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, munich_quantum_toolkit, quantum_simulation, decis
 excerpt: "MQT DDSIM and MQT YAQS are the Munich Quantum Toolkit's main simulation engines, using decision diagrams for structured circuits and tensor networks for noisy, open quantum systems."
 ---
 
+# Munich Quantum Toolkit Simulation Engines - MQT DDSIM and MQT YAQS
+
 ## Contents
 
 - [Side-by-Side Comparison](#side-by-side-comparison)

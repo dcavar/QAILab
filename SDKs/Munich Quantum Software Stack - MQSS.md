@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, munich_quantum_valley, hpc, hybrid_computing, qua
 excerpt: "The Munich Quantum Software Stack is a modular, open-source ecosystem that connects high-level quantum workflows to diverse quantum hardware and HPC environments."
 ---
 
+# Munich Quantum Software Stack - MQSS
+
 ## Contents
 
 - [Core Layers & Projects](#core-layers--projects)

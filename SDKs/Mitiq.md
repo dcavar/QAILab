@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, error_mitigation, nisq, python, open_source]
 excerpt: "Mitiq is the Unitary Foundation's open-source Python toolkit for quantum error mitigation, designed to wrap around the SDK you already use."
 ---
 
+# Mitiq
+
 ## Contents
 
 - [Main Techniques](#main-techniques)

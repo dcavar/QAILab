@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, intel, cpp, llvm, quantum_compiler, dormant]
 excerpt: "The Intel Quantum SDK is a C++ quantum programming environment built on an LLVM-based compiler. The project appears to be dormant."
 ---
 
+# Intel Quantum SDK
+
 ## Contents
 
 - [What It Is For](#what-it-is-for)

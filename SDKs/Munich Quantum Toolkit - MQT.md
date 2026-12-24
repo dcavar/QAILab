@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, munich_quantum_toolkit, design_automation, quantu
 excerpt: "The Munich Quantum Toolkit is an open-source suite of quantum design automation software for simulation, compilation, verification, and error correction."
 ---
 
+# Munich Quantum Toolkit - MQT
+
 ## Contents
 
 - [Backbone: MQT Core](#backbone-mqt-core)

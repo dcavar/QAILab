@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, mindspore, quantum_machine_learning, quantum_simu
 excerpt: "MindQuantum is a hybrid quantum-classical framework from the MindSpore community that combines a fast circuit simulator with automatic differentiation for NISQ algorithms."
 ---
 
+# MindSpore MindQuantum
+
 ## Contents
 
 - [What It Is For](#what-it-is-for)
