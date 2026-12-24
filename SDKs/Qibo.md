@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, qibo, quantum_simulation, quantum_control, calibr
 excerpt: "Qibo is an open-source, full-stack Python framework for quantum simulation, laboratory hardware control, and automated QPU calibration."
 ---
 
+# Qibo
+
 ## Contents
 
 - [Core Modules of the Qibo Ecosystem](#core-modules-of-the-qibo-ecosystem)

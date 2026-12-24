@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, zx_calculus, circuit_optimization, quantum_compil
 excerpt: "PyZX is an open-source Python library that rewrites and optimizes quantum circuits using the ZX-calculus, a graphical language for quantum computation."
 ---
 
+# PyZX
+
 ## Contents
 
 - [What It Is For](#what-it-is-for)

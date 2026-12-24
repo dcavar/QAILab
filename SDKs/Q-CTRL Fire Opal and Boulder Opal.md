@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, q_ctrl, error_suppression, quantum_control, pulse
 excerpt: "Q-CTRL offers two products for noisy quantum hardware: Fire Opal suppresses errors automatically when circuits run, and Boulder Opal designs control pulses for hardware teams."
 ---
 
+# Q-CTRL Fire Opal and Boulder Opal
+
 ## Contents
 
 - [The Pipeline](#the-pipeline)
