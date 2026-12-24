@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, quantum_simulation, hpc, gpu_acceleration, cpp]
 excerpt: "QuEST is a high-performance C/C++ simulator of statevectors and density matrices that runs the same code on laptops, GPUs, and distributed supercomputers."
 ---
 
+# QuEST
+
 ## Contents
 
 - [What It Is For](#what-it-is-for)

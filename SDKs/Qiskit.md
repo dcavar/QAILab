@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, ibm, qiskit, quantum_circuits, transpilation, pyt
 excerpt: "Qiskit is IBM's open-source quantum computing SDK for building circuits, transpiling them, and running them on quantum hardware."
 ---
 
+# Qiskit
+
 ## Contents
 
 - [Qiskit 1.x vs. Qiskit 2.x (Current v2.6.3)](#qiskit-1x-vs-qiskit-2x-current-v263)

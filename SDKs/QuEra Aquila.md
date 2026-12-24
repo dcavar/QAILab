@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, quera, neutral_atoms, analog_quantum_computing, q
 excerpt: "QuEra Aquila is a 256-qubit neutral-atom quantum computer that runs analog Hamiltonian simulations and is accessible through Amazon Braket."
 ---
 
+# QuEra Aquila
+
 ## Contents
 
 - [Hardware Specifications & Operating Limits](#hardware-specifications--operating-limits)

@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, qpiai, superconducting_qubits, quantum_circuits, 
 excerpt: "The QpiAI Quantum SDK is a Python framework for building circuits and running them on QpiAI's simulators and superconducting QPUs, released as open source in July 2026."
 ---
 
+# QpiAI Quantum SDK
+
 ## Contents
 
 - [What It Is For](#what-it-is-for)

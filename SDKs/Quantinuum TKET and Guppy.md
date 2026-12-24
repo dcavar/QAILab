@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, quantinuum, tket, guppy, quantum_compiler, fault_
 excerpt: "Quantinuum's open-source stack pairs TKET, for hardware-agnostic circuit compilation, with Guppy, for fault-tolerant quantum-classical programming."
 ---
 
+# Quantinuum TKET and Guppy
+
 ## Contents
 
 - [Core Components of Quantinuum's Software Stack](#core-components-of-quantinuums-software-stack)

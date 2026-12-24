@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, quandela, photonic_quantum_computing, linear_opti
 excerpt: "Perceval is Quandela's open-source Python framework for building linear-optical circuits, simulating them, and running them on photonic QPUs."
 ---
 
+# Quandela Perceval
+
 ## Contents
 
 - [What It Is For](#what-it-is-for)

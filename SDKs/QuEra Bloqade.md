@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, quera, bloqade, neutral_atoms, analog_quantum_com
 excerpt: "Bloqade is QuEra's open-source Python SDK for programming neutral-atom quantum computers, covering analog simulation, atom shuttling, and quantum error correction."
 ---
 
+# QuEra Bloqade
+
 ## Contents
 
 - [Core Modules & Capabilities](#core-modules--capabilities)
