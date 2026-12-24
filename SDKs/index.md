@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, overview, quantum_software, comparison]
 excerpt: "An overview of quantum SDKs and platforms, both current and outdated, with a quick guide to choosing one by goal."
 ---
 
+# Quantum SDKs and Platforms
+
 ## Contents
 
 - [Key Additional SDKs & Platforms to Consider](#key-additional-sdks--platforms-to-consider)

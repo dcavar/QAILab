@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, infleqtion, quantum_compiler, circuit_optimizatio
 excerpt: "Infleqtion Superstaq is a physics-aware quantum compiler and benchmarking platform that optimizes programs down to device-native gates and pulse parameters."
 ---
 
+# Infleqtion Superstaq
+
 ## Contents
 
 - [Core Architecture & Capabilities](#core-architecture--capabilities)

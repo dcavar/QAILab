@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, google, stim, quantum_error_correction, stabilize
 excerpt: "Stim is Google's high-speed simulator for Clifford stabilizer circuits and quantum error correction, presented here alongside modality-specific SDKs such as Bloqade, Pulser, and Superstaq."
 ---
 
+# Google Stim
+
 ## Contents
 
 - [Google Stim: High-Throughput QEC Simulation](#google-stim-high-throughput-qec-simulation)

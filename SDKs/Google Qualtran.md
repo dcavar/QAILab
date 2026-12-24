@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, google, qualtran, fault_tolerance, resource_estim
 excerpt: "Qualtran is Google Quantum AI's open-source Python library for expressing, simulating, and analyzing large-scale fault-tolerant quantum algorithms through building blocks called Bloqs."
 ---
 
+# Google Qualtran
+
 ## Contents
 
 - [Core Architecture & Capabilities](#core-architecture--capabilities)

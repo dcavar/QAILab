@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, measurement_based_quantum_computing, quantum_simu
 excerpt: "Graphix is an open-source Python library for building, optimizing, and simulating measurement-based quantum computation on entangled graph states."
 ---
 
+# Graphix
+
 ## Contents
 
 - [What It Is For](#what-it-is-for)
