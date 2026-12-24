@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, classiq, qmod, circuit_synthesis, algorithm_desig
 excerpt: "The Classiq Platform turns high-level functional descriptions of quantum algorithms into optimized, hardware-aware circuits without manual gate-level wiring."
 ---
 
+# Classiq Platform
+
 ## Contents
 
 - [Core Architecture & Capabilities](#core-architecture--capabilities)

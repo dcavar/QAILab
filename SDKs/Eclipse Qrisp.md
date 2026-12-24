@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, qrisp, quantum_programming, high_level_programmin
 excerpt: "Eclipse Qrisp is an open-source Python framework for writing quantum algorithms with typed variables, ordinary arithmetic, and automatic uncomputation instead of individual gates and qubits."
 ---
 
+# Eclipse Qrisp
+
 ## Contents
 
 - [The Idea](#the-idea)

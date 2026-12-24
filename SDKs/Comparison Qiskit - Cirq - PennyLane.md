@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, comparison, qiskit, cirq, pennylane, quantum_comp
 excerpt: "A side-by-side comparison of Qiskit, Cirq, and PennyLane for circuit compilation, hardware routing, scheduling, and differentiable workflows."
 ---
 
+# Comparison Qiskit - Cirq - PennyLane
+
 ## Contents
 
 - [Side-by-Side Comparison](#side-by-side-comparison)

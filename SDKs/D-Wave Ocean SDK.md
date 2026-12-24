@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, d_wave, quantum_annealing, optimization, hybrid_c
 excerpt: "The D-Wave Ocean SDK is an open-source suite of tools for formulating combinatorial optimization problems and running them on quantum annealers and hybrid solvers through the Leap cloud service."
 ---
 
+# D-Wave Ocean SDK
+
 ## Contents
 
 - [Core Packages in the Ocean Stack](#core-packages-in-the-ocean-stack)
