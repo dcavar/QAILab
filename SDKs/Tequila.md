@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, variational_algorithms, quantum_chemistry, differ
 excerpt: "Tequila is an open-source Python framework for variational quantum algorithms in which expectation values can be added, multiplied, differentiated, and minimized like ordinary functions."
 ---
 
+# Tequila
+
 ## Contents
 
 - [What It Is For](#what-it-is-for)

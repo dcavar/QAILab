@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, xanadu, photonic_quantum_computing, continuous_va
 excerpt: "Strawberry Fields is Xanadu's Python library for continuous-variable photonic quantum computing. It is deprecated, and its repository was archived in January 2026."
 ---
 
+# Xanadu Strawberry Fields
+
 ## Contents
 
 - [Core Architecture & Capabilities](#core-architecture--capabilities)

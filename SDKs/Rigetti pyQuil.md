@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, rigetti, quil, superconducting_qubits, qpu_access
 excerpt: "pyQuil is Rigetti's open-source Python library for writing programs in the Quil instruction language and running them on its superconducting QPUs."
 ---
 
+# Rigetti pyQuil
+
 ## Contents
 
 - [The Pipeline](#the-pipeline)

@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, qutip, open_quantum_systems, quantum_simulation, 
 excerpt: "QuTiP, the Quantum Toolbox in Python, is the standard open-source library for simulating the dynamics of open quantum systems."
 ---
 
+# QuTiP
+
 ## Contents
 
 - [What It Is For](#what-it-is-for)

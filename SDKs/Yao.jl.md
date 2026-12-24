@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, julia, quantum_simulation, differentiable_program
 excerpt: "Yao.jl is an open-source quantum computing framework written natively in Julia for fast circuit simulation, automatic differentiation, and extensible algorithm design."
 ---
 
+# Yao.jl
+
 ## Contents
 
 - [Core Architecture & Capabilities](#core-architecture--capabilities)

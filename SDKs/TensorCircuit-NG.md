@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, tensor_networks, quantum_machine_learning, quantu
 excerpt: "TensorCircuit-NG is an open-source quantum framework built on tensor networks and machine-learning backends, and the maintained successor to Tencent's TensorCircuit."
 ---
 
+# TensorCircuit-NG
+
 ## Contents
 
 - [What It Is For](#what-it-is-for)

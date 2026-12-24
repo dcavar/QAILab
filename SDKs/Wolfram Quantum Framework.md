@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, wolfram, mathematica, symbolic_computation, quant
 excerpt: "The Wolfram Quantum Framework brings symbolic quantum mechanics, numerical simulation, tensor networks, and cloud QPU access to Mathematica and the Wolfram Language."
 ---
 
+# Wolfram Quantum Framework
+
 ## Contents
 
 - [Core Goals of the Framework](#core-goals-of-the-framework)

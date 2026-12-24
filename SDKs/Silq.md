@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, silq, quantum_programming, programming_language, 
 excerpt: "Silq is a high-level quantum programming language from ETH Zürich with a strong static type system and safe automatic uncomputation."
 ---
 
+# Silq
+
 ## Contents
 
 - [What Makes It Different](#what-makes-it-different)

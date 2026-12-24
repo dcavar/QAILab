@@ -6,6 +6,8 @@ tags: [quantum_computing, sdk, pytorch, quantum_machine_learning, quantum_simula
 excerpt: "TorchQuantum is an open-source PyTorch library from the MIT HAN Lab for simulating and training quantum circuits with batching, GPU execution, and automatic gradients."
 ---
 
+# TorchQuantum
+
 ## Contents
 
 - [What It Is For](#what-it-is-for)
