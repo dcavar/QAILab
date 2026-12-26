@@ -8,9 +8,9 @@ author: Damir Cavar
 ---
 # Introduction
 
-The Quantum AI in the AI &amp; NLP Lab is currently a study group focusing on the most recent papers in Quantum AI. Our goal is to familiarize participants with the different tools and environments for QAI and work on interesting questions related to Quantum and AI related computation or cognitive aspects of AI, NLP, and quantum models.
+The Quantum AI in the AI Lab is currently a study group focusing on the most recent papers in Quantum AI. Our goal is to familiarize participants with the different tools and environments for QAI and work on interesting questions related to Quantum and AI related computation or cognitive aspects of AI, NLP, and quantum models.
 
-The study group meets independently of the AI &amp; NLP Lab weekly meeting at [IU-B](https://www.iu.edu/). If you want to join this meeting, contact [Damir Cavar] directly.
+The study group meets independently of the AI Lab weekly meeting at [IU-B](https://www.iu.edu/). If you want to join this meeting, contact [Damir Cavar] directly.
 
 See also the recent [IU News article](https://news.iu.edu/live/news/37695-iu-led-research-project-aims-to-improve) for further details.
 
