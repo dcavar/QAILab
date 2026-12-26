@@ -15,6 +15,9 @@ author: Damir Cavar
 - [PennyLane] - The definitive open-source Python framework for quantum programming. Built by researchers, for research.
 - [OpenQSE] - Open QHPC Software Ecosystem
 
+- [IBM Quantum Composer](https://quantum.cloud.ibm.com/composer)
+
+
 
 [D. Cavar]: http://damir.cavar.me/ "Damir Cavar"
 [Cavar, D.]: http://damir.cavar.me/ "Damir Cavar"

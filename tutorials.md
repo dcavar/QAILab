@@ -8,6 +8,10 @@ author: Damir Cavar
 ---
 # Tutorials
 
+- C2QA (Co-design Center for Quantum Advantage) Programs:
+    - [QIS 101: Foundations of Quantum Information Science](https://www.bnl.gov/education/programs/program.php?q=264)
+    - [QIS 301: Quantum Characterization, Verification, and Validation](https://www.bnl.gov/quantumcenter/self-study.php)
+    - [Quantum Thursdays Lectures](https://www.bnl.gov/quantumcenter/quantum-thursdays.php)
 - [IBM Quantum Learning](https://quantum.cloud.ibm.com/learning/en)
     - [Quantum Information and Computation by John Watrous](https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information)
     - [From Zero to Quantum - Use A Quantum Computer Today Ep.1](https://youtu.be/vSFv_i_FAXg?si=Bv58Fr5Q3TNgj0vI)
