@@ -15,9 +15,9 @@ The Quantum AI Lab is located at [Indiana University at Bloomington](https://iu.
 
 **The Quantum AI Lab meetings during the Spring Semester of 2027 are held in Luddy Hall BL IF room TBA every TBA from TBA to TBA PM.**
 
-Please contact [Damir Cavar] if you are interested in joining the Quantum AI Lab or the AI &amp; NLP Lab meetings.
+Please contact [Damir Cavar] if you are interested in joining the Quantum AI Lab or the AI Lab meetings.
 
-See the public calendar with all the meeting times and details: [AI &amp; NLP Lab and Quantum AI Lab Event Calendar](https://calendar.google.com/calendar/embed?src=3h9o18o7i82tjmmt5q2j3qgkj8%40group.calendar.google.com&ctz=America%2FNew_York). More information on the [AI &amp; NLP Lab](https://ai-science-labs.org/) on its [website](https://ai-science-labs.org/).
+See the public calendar with all the meeting times and details: [AI Lab and Quantum AI Lab Event Calendar](https://calendar.google.com/calendar/embed?src=3h9o18o7i82tjmmt5q2j3qgkj8%40group.calendar.google.com&ctz=America%2FNew_York). More information on the [AI Lab](https://ai-science-labs.org/) on its [website](https://ai-science-labs.org/).
 
 
 ## Schedule
