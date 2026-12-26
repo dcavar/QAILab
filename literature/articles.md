@@ -21,6 +21,8 @@ Created: [Damir Cavar], 2026-12-25
 - Shor, P. W. (1994). Algorithms for quantum computation: Discrete logarithms and factoring. In *Proceedings of the 35th Annual Symposium on Foundations of Computer Science* (pp. 124–134). IEEE. [DOI](https://doi.org/10.1109/SFCS.1994.365700).
 
 
+## Other Topics
+
 - [Quantum Machine Learning and Variational Methods](./articles_QML)
 - [Quantum AI and Artificial Intelligence for Quantum Computing](./articles_QAI)
 - [Quantum Software, Compilers, and SDKs](./articles_software_compilers)
