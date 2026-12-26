@@ -10,7 +10,7 @@ author: Damir Cavar
 
 - [IBM Quantum Learning](https://quantum.cloud.ibm.com/learning/en)
     - [Quantum Information and Computation by John Watrous](https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information)
-    - [From Zero to Quantum | Use A Quantum Computer Today Ep.1](https://youtu.be/vSFv_i_FAXg?si=Bv58Fr5Q3TNgj0vI)
+    - [From Zero to Quantum - Use A Quantum Computer Today Ep.1](https://youtu.be/vSFv_i_FAXg?si=Bv58Fr5Q3TNgj0vI)
     - [he Math Behind Quantum Entanglement - Use A Quantum Computer Today Ep.2](https://youtu.be/lKFElrwEZrU?si=3UmySSBAA3E2UCf3)
     - [Your First Quantum Experiment - Use a Quantum Computer Today Ep.3](https://youtu.be/kniiVC538nY?si=V6wSBxtt_5rQ9hu1)
     - [The Quantum Applications That Actually Matter - Use a Quantum Computer Today Ep.4](https://youtu.be/y_1SiE1tlTk?si=YJDxRWYAXTSTjC4C)
