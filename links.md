@@ -40,3 +40,16 @@ author: Damir Cavar
 - [Executive Order 14365: Ensuring a National Policy Framework for Artificial Intelligence](https://www.whitehouse.gov/presidential-actions/2025/12/eliminating-state-law-obstruction-of-national-artificial-intelligence-policy/)
 - [Executive Order 14413: Ushering in the next frontier of Quantum Innovation](https://www.whitehouse.gov/presidential-actions/2026/06/ushering-in-the-next-frontier-of-quantum-innovation/)
 
+
+# Industry and Cloud Services
+
+- [IBM Quantum](https://www.ibm.com/quantum)
+    - [IBM Quantum Learning](https://quantum.cloud.ibm.com/learning/en)
+- [IQM](https://iqm.tech/)
+    - [IQM Academy](https://www.iqmacademy.com)
+- [Quantinuum](https://www.quantinuum.com/)
+    - [Quantinuum Nexus Developer Platform](https://www.quantinuum.com/products-solutions/nexus-developer-platform)
+- [Xanadu](https://www.xanadu.ai)
+    - [PennyLane SDK](https://www.xanadu.ai/products/pennylane/)
+    - [PennyLane.ai](https://pennylane.ai)
+
