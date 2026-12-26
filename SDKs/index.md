@@ -22,6 +22,9 @@ This page was generated with the help of [Google Search](https://www.google.com/
     - [General-Purpose Frameworks](#general-purpose-frameworks)
     - [High-Level Languages and Algorithm Design](#high-level-languages-and-algorithm-design)
     - [Cloud Platforms and Portability](#cloud-platforms-and-portability)
+      - [Multi-Vendor Cloud Services](#multi-vendor-cloud-services)
+      - [Hardware Vendor Cloud Services](#hardware-vendor-cloud-services)
+      - [Cloud Compilation and Synthesis Services](#cloud-compilation-and-synthesis-services)
     - [Hardware Vendor SDKs](#hardware-vendor-sdks)
     - [Neutral Atoms](#neutral-atoms)
     - [Photonics](#photonics)
@@ -93,10 +96,43 @@ See also [Comparison Qiskit - Cirq - PennyLane](/SDKs/Comparison%20Qiskit%20-%20
 
 ### Cloud Platforms and Portability
 
-| SDK | Best for | Latest version | Local note |
+The SDKs in the other sections write the programs; the services below run them on remote QPUs and simulators. They are grouped by kind: services that host several vendors, services run by a single hardware maker, and cloud-hosted compilers.
+
+#### Multi-Vendor Cloud Services
+
+| Service | Hardware offered | Client SDK and latest version | Local note |
 |---|---|---|---|
-| [Amazon Braket](https://aws.amazon.com/braket/) ([GitHub](https://github.com/amazon-braket/amazon-braket-sdk-python)) | One managed service for several hardware vendors | 1.128.2 (Nov 2026) | [Amazon Braket](/SDKs/Amazon%20Braket) |
-| [qBraid SDK](https://docs.qbraid.com/v2/sdk) ([GitHub](https://github.com/qBraid/qBraid)) | Converting between SDKs and submitting to many providers | 0.13.1 (Nov 2026) | [qBraid SDK](/SDKs/qBraid%20SDK) |
+| [Amazon Braket](https://aws.amazon.com/braket/) ([GitHub](https://github.com/amazon-braket/amazon-braket-sdk-python)) | QPUs from several vendors (including [IonQ](https://www.ionq.com/), [IQM](https://iqm.tech/), [Rigetti](https://www.rigetti.com/) and [QuEra Aquila](/SDKs/QuEra%20Aquila)), plus the SV1, DM1 and TN1 simulators | `amazon-braket-sdk` 1.128.2 (Nov 2026) | [Amazon Braket](/SDKs/Amazon%20Braket) |
+| [Azure Quantum](https://quantum.microsoft.com/) ([docs](https://learn.microsoft.com/en-us/azure/quantum/)) | [Quantinuum](https://www.quantinuum.com/), [IonQ](https://www.ionq.com/), [Pasqal](https://www.pasqal.com/) and [Rigetti](https://www.rigetti.com/) targets, plus the resource estimator | [Microsoft QDK](/SDKs/Microsoft%20Quantum%20Development%20Kit%20-%20QDK) 1.35.0 (Dec 2026) | [Microsoft Quantum Development Kit - QDK](/SDKs/Microsoft%20Quantum%20Development%20Kit%20-%20QDK) |
+| [qBraid](https://www.qbraid.com/) ([GitHub](https://github.com/qBraid/qBraid)) | Many providers through one account, plus the qBraid Lab notebook environment | [qBraid SDK](https://docs.qbraid.com/v2/sdk) 0.13.1 (Nov 2026) | [qBraid SDK](/SDKs/qBraid%20SDK) |
+| [Strangeworks](https://strangeworks.com/) | Several vendors' QPUs, reachable from the Wolfram Quantum Framework | Not covered in the notes | [Wolfram Quantum Framework](/SDKs/Wolfram%20Quantum%20Framework) |
+
+#### Hardware Vendor Cloud Services
+
+| Service | Hardware offered | Client SDK | Local note |
+|---|---|---|---|
+| [IBM Quantum Platform](https://quantum.cloud.ibm.com/) ([IBM Quantum](https://www.ibm.com/quantum)) | [IBM](https://www.ibm.com/quantum)'s superconducting QPUs | [Qiskit](/SDKs/Qiskit) with `qiskit-ibm-runtime` | [Qiskit](/SDKs/Qiskit) |
+| [Google Quantum Engine](https://quantumai.google/cirq/google/engine) | [Google Quantum AI](https://quantumai.google/)'s superconducting processors (access by invitation) | [Cirq](/SDKs/Google%20Cirq) (`cirq_google`) | [Google Cirq](/SDKs/Google%20Cirq) |
+| [Quantinuum Nexus](https://www.quantinuum.com/blog/introducing-quantinuum-nexus-our-all-in-one-quantum-computing-platform) | [Quantinuum](https://www.quantinuum.com/)'s trapped-ion H-Series and Helios systems | `qnexus`, with [TKET and Guppy](/SDKs/Quantinuum%20TKET%20and%20Guppy) | [Quantinuum TKET and Guppy](/SDKs/Quantinuum%20TKET%20and%20Guppy) |
+| [D-Wave Leap](https://www.dwavequantum.com/solutions-and-products/cloud-platform/) | [D-Wave](https://www.dwavequantum.com/) quantum annealers and hybrid solvers | [D-Wave Ocean SDK](/SDKs/D-Wave%20Ocean%20SDK) | [D-Wave Ocean SDK](/SDKs/D-Wave%20Ocean%20SDK) |
+| [Rigetti Quantum Cloud Services (QCS)](https://qcs.rigetti.com/) | [Rigetti](https://www.rigetti.com/)'s superconducting QPUs | [Rigetti pyQuil](/SDKs/Rigetti%20pyQuil) | [Rigetti pyQuil](/SDKs/Rigetti%20pyQuil) |
+| [IQM Resonance](https://resonance.meetiqm.com/) | [IQM](https://iqm.tech/)'s superconducting computers | [IQM SDK](/SDKs/IQM%20SDK), or [Eclipse Qrisp](/SDKs/Eclipse%20Qrisp) (`IQMBackend`) | [IQM SDK](/SDKs/IQM%20SDK) |
+| [Pasqal Cloud](https://www.pasqal.com/) | [Pasqal](https://www.pasqal.com/)'s neutral-atom QPUs and cloud emulators | [Pasqal Pulser](/SDKs/Pasqal%20Pulser) (`pasqal-cloud`) | [Pasqal Pulser](/SDKs/Pasqal%20Pulser) |
+| [Quandela Cloud](https://cloud.quandela.com/webide/) | [Quandela](https://www.quandela.com/)'s photonic QPUs | [Quandela Perceval](/SDKs/Quandela%20Perceval) | [Quandela Perceval](/SDKs/Quandela%20Perceval) |
+| [AQT Arnica](https://www.aqt.eu/) | [AQT](https://www.aqt.eu/)'s trapped-ion QPUs | [Eclipse Qrisp](/SDKs/Eclipse%20Qrisp) (`AQTBackend`) | [Eclipse Qrisp](/SDKs/Eclipse%20Qrisp) |
+| [Origin Quantum Cloud](https://qcloud.originqc.com.cn/) | [Origin Quantum](https://originqc.com.cn/en/)'s superconducting processors, including Origin Wukong | [Origin Quantum QPanda3](/SDKs/Origin%20Quantum%20QPanda3) (`pyqpanda3.qcloud`) | [Origin Quantum QPanda3](/SDKs/Origin%20Quantum%20QPanda3) |
+| [China Telecom quantum cloud](https://qc.zdxlz.com/) | [China Telecom](https://www.chinatelecom-h.com/en/)'s quantum computers | [China Telecom Cqlib](/SDKs/China%20Telecom%20Cqlib) | [China Telecom Cqlib](/SDKs/China%20Telecom%20Cqlib) |
+| [QpiAI QCloud](https://qpiai.tech/) | [QpiAI](https://qpiai.tech/)'s 8-qubit and 25-qubit systems | [QpiAI Quantum SDK](/SDKs/QpiAI%20Quantum%20SDK) | [QpiAI Quantum SDK](/SDKs/QpiAI%20Quantum%20SDK) |
+
+The Xanadu Cloud endpoints for [Strawberry Fields](/SDKs/Xanadu%20Strawberry%20Fields) have been shut down; see [Outdated SDKs and Environments](#outdated-sdks-and-environments).
+
+#### Cloud Compilation and Synthesis Services
+
+| Service | What it does | Client SDK | Local note |
+|---|---|---|---|
+| [Infleqtion Superstaq](https://infleqtion.com/quantum-software/) | Cloud-hosted compiler that tunes circuits to a specific device, including [IBM Quantum](https://www.ibm.com/quantum) backends | `qiskit-superstaq`, `cirq-superstaq` 0.5.70 (Sep 2026) | [Infleqtion Superstaq](/SDKs/Infleqtion%20Superstaq) |
+| [Classiq Platform](https://www.classiq.io/) | Cloud-hosted circuit synthesis, with execution on [Amazon Braket](/SDKs/Amazon%20Braket), [Azure Quantum](https://quantum.microsoft.com/) and [IBM Quantum](https://www.ibm.com/quantum) | `classiq` 1.41.0 (Dec 2026) | [Classiq Platform](/SDKs/Classiq%20Platform) |
+| Q-CTRL [Fire Opal](https://q-ctrl.com/fire-opal) | Error suppression applied to jobs run on IBM Cloud, [Amazon Braket](/SDKs/Amazon%20Braket) and [IonQ](https://www.ionq.com/) | `fire-opal` 13.3.0 (Dec 2026) | [Q-CTRL Fire Opal and Boulder Opal](/SDKs/Q-CTRL%20Fire%20Opal%20and%20Boulder%20Opal) |
 
 ### Hardware Vendor SDKs
 
