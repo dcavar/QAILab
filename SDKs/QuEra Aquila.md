@@ -5,9 +5,7 @@ author: Damir Cavar
 tags: [quantum_computing, sdk, quera, neutral_atoms, analog_quantum_computing, quantum_hardware, amazon_braket]
 excerpt: "QuEra Aquila is a 256-qubit neutral-atom quantum computer that runs analog Hamiltonian simulations and is accessible through Amazon Braket."
 ---
-
 # QuEra Aquila
-
 
 Created by: [Damir Cavar](https://damir.cavar.me/)
 
@@ -40,6 +38,7 @@ This page was generated with the help of [Google Search](https://www.google.com/
 
 Launched in November 2022 as the first publicly accessible neutral-atom processor on a major cloud, Aquila does not execute discrete digital logic gates like `CNOT` or `H`. Instead, it lets you arrange individual rubidium-87 atoms into custom 1D or 2D geometric patterns using laser tweezers and evolve the entire interacting quantum many-body system continuously under time-dependent laser pulses. [1](https://pennylane.ai/demos/ahs_aquila), [2](https://www.quera.com/aquila), [3](https://www.quera.com/ai-info-page), [4](https://aws.amazon.com/blogs/quantum-computing/amazon-braket-launches-aquila-the-first-neutral-atom-quantum-processor-from-quera-computing/), [5](https://www.youtube.com/watch?v=ItZi41imYRc), [6](https://www.quantumatlas.in/hardware/quera-aquila)
 
+
 ## Hardware Specifications & Operating Limits
 
 |Parameter|Aquila Specification|
@@ -54,6 +53,7 @@ Launched in November 2022 as the first publicly accessible neutral-atom processo
 |**van der Waals Coefficient (C₆)**|862,690 × 2π MHz⋅μm⁶ (for $\vert 70S_{1/2}\rangle$ Rydberg state)|
 |**Max Evolution Time & Rate**|4.0 μs coherent pulse duration; ~3 shots per second|
 |**Cloud Availability**|[Amazon Braket](/SDKs/Amazon%20Braket) (`us-east-1`), >100–130 hrs/week (~99% uptime)|
+
 
 ## How Aquila Works Under the Hood
 
@@ -71,6 +71,7 @@ Optical traps briefly switch off while global two-photon lasers drive atoms betw
 ### 4. Projective Fluorescence Readout
 Traps turn back on: ground-state atoms ($\vert g\rangle$) remain trapped and fluoresce brightly under a readout laser (recorded as `1` in [Braket](/SDKs/Amazon%20Braket) / `0` in [Bloqade](/SDKs/QuEra%20Bloqade)), whereas Rydberg-excited atoms ($\vert r\rangle$) are anti-trapped and ejected from the array (appearing dark). [1](https://arxiv.org/html/2611.40254v1), [2](https://www.youtube.com/watch?v=lfoxGYzdI0s)
 
+
 ## Governing Hamiltonian & Core Applications
 
 Instead of decomposing algorithms into gate circuits, you program Aquila by shaping the global Rabi drive Ω(t), phase φ(t), global detuning Δ(t), optional local detuning weights $\Delta_j(t)$ (via Spatial Light Modulator), and 2D coordinates $\mathbf{r}_{j}$ in the Rydberg Hamiltonian: [1](https://pennylane.ai/demos/ahs_aquila), [2](https://arxiv.org/html/2611.40254v1), [3](https://www.youtube.com/watch?v=EbKc8JKbyRQ&t=6)
@@ -79,6 +80,7 @@ Instead of decomposing algorithms into gate circuits, you program Aquila by shap
 - **Quantum many-body physics & phase transitions.** Researchers at NERSC, Purdue, and academic labs use Aquila to probe quantum spin liquids on Kagome lattices, prethermal dynamical phase transitions, quantum many-body scars, and lattice gauge theories. [1](https://aws.amazon.com/blogs/quantum-computing/observing-prethermal-dynamical-phase-transitions-on-quera-aquila-with-amazon-braket/), [2](https://aws.amazon.com/blogs/quantum-computing/amazon-braket-launches-aquila-the-first-neutral-atom-quantum-processor-from-quera-computing/), [3](https://www.youtube.com/watch?v=EbKc8JKbyRQ&t=6)
 - **Quantum machine learning & reservoir computing.** Using the natural nonlinear dynamics of 2D Rydberg arrays as a high-dimensional physical feature map, Aquila has been demonstrated on graph classification and quantum reservoir learning tasks. [1](https://www.quera.com/aquila)
 - **Where Aquila fits in [QuEra](https://www.quera.com/)'s hardware roadmap.** Aquila is [QuEra](https://www.quera.com/)'s first-generation _analog_ cloud machine; [QuEra](https://www.quera.com/) follows it with **Gemini** (a 260-qubit _digital_ gate-based processor using zoned atom shuttling) and **Libra** (a fault-tolerant logical processor slated for [Amazon Braket](/SDKs/Amazon%20Braket) in 2028). You can explore additional architecture notes in the [Quantum Atlas QuEra Aquila summary](https://www.quantumatlas.in/hardware/quera-aquila). [1](https://www.quera.com/ai-info-page), [2](https://www.quera.com/neutral-atom-platform)
+
 
 ## The Pipeline
 
@@ -90,10 +92,12 @@ Instead of decomposing algorithms into gate circuits, you program Aquila by shap
 | **Submit** the job | [Amazon Braket](/SDKs/Amazon%20Braket) |
 | **Interpret** the readout | Trapped atoms are in the ground state; missing atoms were excited |
 
+
 ## When to Choose It
 
 - **Choose it** for analog simulation of many-body physics or independent-set problems.
 - **Look elsewhere** for gate-based circuits, which Aquila does not run: see the other devices in [Amazon Braket](/SDKs/Amazon%20Braket).
+
 
 ## Sources
 

@@ -5,9 +5,7 @@ author: Damir Cavar
 tags: [quantum_computing, sdk, quandela, photonic_quantum_computing, linear_optics, python, open_source]
 excerpt: "Perceval is Quandela's open-source Python framework for building linear-optical circuits, simulating them, and running them on photonic QPUs."
 ---
-
 # Quandela Perceval
-
 
 Created by: [Damir Cavar](https://damir.cavar.me/)
 
@@ -34,6 +32,7 @@ This page was generated with the help of [Google Search](https://www.google.com/
 | **Status** | Active |
 | **Hardware** | [Quandela](https://www.quandela.com/) photonic QPUs via [Quandela Cloud](https://cloud.quandela.com/webide/) |
 
+
 ## What It Is For
 
 Perceval describes computation in terms of **photons in optical modes**, not qubits and gates. That makes it the discrete-variable counterpart to [Xanadu Strawberry Fields](/SDKs/Xanadu%20Strawberry%20Fields), which works with continuous-variable (squeezed-light) optics.
@@ -42,6 +41,7 @@ Perceval describes computation in terms of **photons in optical modes**, not qub
 - **Source and noise modelling**: imperfect single-photon sources can be modelled as well as ideal ones.
 - **Several simulation backends**, optimized in C, behind one interface.
 - **Same interface for simulation and QPU**: a `Processor` is local; remote processors target the cloud.
+
 
 ## The Pipeline
 
@@ -52,6 +52,7 @@ Perceval describes computation in terms of **photons in optical modes**, not qub
 | **Set** the input photons | `with_input` |
 | **Run** | `Sampler` |
 | **Analyze** the output | Probabilities or samples of photon counts |
+
 
 ## Example: Hong-Ou-Mandel Interference
 
@@ -72,15 +73,18 @@ print(sampler.probs()["results"])
 
 Output (run with 1.3.2): `|2,0>: 0.5` and `|0,2>: 0.5`. The `|1,1>` outcome is absent.
 
+
 ## Related Packages
 
 - **[perceval-interop](https://perceval.quandela.net/interopdocs/)**: bridges to [Qiskit](/SDKs/Qiskit), [QuTiP](/SDKs/QuTiP), cQASM and myQLM. These used to be part of Perceval itself.
 - **[MerLin](https://merlinquantum.ai)** (`merlinquantum`, 0.4.2): quantum neural network models built on photonic circuits. Labelled a preview by its authors.
 
+
 ## When to Choose It
 
 - **Choose it** for boson sampling, linear-optical gates, photonic QML, or access to [Quandela](https://www.quandela.com/) hardware.
 - **Look elsewhere** for Gaussian or squeezed-light optics ([Piquasso](/SDKs/Piquasso)) or ordinary gate-model circuits ([Qiskit](/SDKs/Qiskit), [Cirq](/SDKs/Google%20Cirq)).
+
 
 ## Sources
 

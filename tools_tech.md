@@ -9,6 +9,7 @@ author: Damir Cavar
 
 # Tools and Technologies
 
+- [OpenQASM - Open Quantum Assembly Language](https://openqasm.com)
 - [Qiskit] - Open-Source Quantum Development
 - [Wolfram Quantum Framework] - omputation framework for quantum circuits and other finite-dimensional quantum systems, Wolfram Language
 - [qrisp] - The next generation of quantum algorithm development (including seamless integration of [JAX])

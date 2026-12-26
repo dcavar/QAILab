@@ -5,9 +5,7 @@ author: Damir Cavar
 tags: [quantum_computing, sdk, quantinuum, nexus, qnexus, guppy, cloud_computing, qpu_access, fault_tolerance]
 excerpt: "Quantinuum Nexus is the developer platform for writing, emulating, running and managing quantum programs on Quantinuum's Helios and H2 systems."
 ---
-
 # Quantinuum Nexus Developer Platform
-
 
 Created by: [Damir Cavar](https://damir.cavar.me/)
 
@@ -38,6 +36,7 @@ The [Quantinuum Nexus Developer Platform](https://www.quantinuum.com/products-so
 | **Status** | Active |
 | **Hardware** | [Quantinuum](https://www.quantinuum.com/) Helios and System Model H2 (trapped ions), and their emulators |
 
+
 ## What Belongs to the Platform
 
 Quantinuum's [platform map](https://docs.quantinuum.com/platform/) divides Nexus into three parts:
@@ -59,6 +58,7 @@ The Guppy toolkit and the Hybrid Workflow Runtime are open source. The language 
 
 Two applications sit on top of Nexus in the platform map: [InQuanto](https://www.quantinuum.com/products-solutions/inquanto) for computational chemistry, and Quantum Origin for quantum randomness.
 
+
 ## What Nexus Console Provides
 
 - **Projects**: every job belongs to a project, which keeps programs, jobs and results together and can be shared with a team.
@@ -67,6 +67,7 @@ Two applications sit on top of Nexus in the platform map: [InQuanto](https://www
 - **Execution insight**: real-time metrics and Shotplot, a view of individual shots, help to find problems in a run.
 - **Error handling with Helios access**: error suppression reduces memory and leakage errors, and Iceberg error detection flags shots in which it finds an error, so that they can be dropped.
 - **Administration**: organization administrators have [their own guide](https://docs.quantinuum.com/nexus/admin_guide/accessing_org_page.html).
+
 
 ## Execution Targets
 
@@ -84,6 +85,7 @@ Nexus-hosted emulators and simulators use a Nexus quota and a first-in, first-ou
 
 [NVIDIA CUDA-Q](/SDKs/NVIDIA%20CUDA-Q) can also target Quantinuum systems.
 
+
 ## The Pipeline
 
 | Step | Tool |
@@ -94,6 +96,7 @@ Nexus-hosted emulators and simulators use a Nexus quota and a first-in, first-ou
 | **Upload** and estimate the cost | `qnx.hugr.upload`, `qnx.hugr.cost_confidence` |
 | **Run** on a hosted emulator, then on hardware | `qnx.start_execute_job` |
 | **Read** results | `qnx.jobs.results`, or the web portal |
+
 
 ## Example: From Local Emulation to Helios
 
@@ -166,6 +169,7 @@ To run on hardware, change `system_name` to a Helios system available to your or
 > [!note] What was tested
 > The local part was run for this page. The Nexus part needs an account and was not submitted; its calls were checked against `qnexus` 0.52.0 and Quantinuum's documentation.
 
+
 ## Cost Control
 
 Guppy programs can loop and branch on measurement results, so the cost of a Helios job is only known at run time. Each submission therefore needs a `max_cost`, and a program that exceeds it is stopped. [1](https://docs.quantinuum.com/systems/trainings/helios/getting_started/costing.html)
@@ -178,20 +182,24 @@ HQC = 5 + (shots / 5000) * (N1q + 10 * N2q + 5 * Nm)
 
 `N1q` and `N2q` are the numbers of physical one-qubit and two-qubit gates, and `Nm` counts measurements, resets and initializations. Each is the maximum over a 10-shot simulation. Quantinuum warns that the estimate is unreliable for programs with complex control flow, and that it is not an upper bound.
 
+
 ## Access
 
 - **Without an account**: Guppy Playpond in the browser, or `guppylang` with Selene on your own machine.
 - **With a Nexus account**: hosted notebooks, simulators and emulators, within your quota. Accounts are [by application](https://nexus.quantinuum.com/signup).
 - **Hardware**: access is arranged through your organization. Eligible startups can apply for complimentary access through the [Startup Partner Program](https://www.quantinuum.com/startup-partner-program).
 
+
 ## Roadmap
 
 On 5 November 2026, Quantinuum published a [multi-year roadmap](https://www.quantinuum.com/blog/build-for-the-fault-tolerant-era-with-quantinuum-nexus) that ties Nexus to its hardware generations: Helios today, Sol in 2027, and Apollo, a universal fault-tolerant computer, in 2029. Nexus is meant to take over more of the work of fault-tolerant development along the way. Guppy FT and Guppy Algorithms, released in September 2026, are the first steps. The later dates are plans, not available products. [1](https://quantumcomputingreport.com/quantinuum-unveils-nexus-roadmap-to-automate-fault-tolerant-application-deployment-through-2029/)
+
 
 ## When to Choose It
 
 - **Choose it** to run on [Quantinuum](https://www.quantinuum.com/) hardware, to write programs with real-time control flow, or to experiment with error-corrected programs without implementing the codes yourself.
 - **Look elsewhere** to reach QPUs from many vendors through one account: [Amazon Braket](/SDKs/Amazon%20Braket) or the [qBraid SDK](/SDKs/qBraid%20SDK). [Azure Quantum](/SDKs/Microsoft%20Quantum%20Development%20Kit%20-%20QDK) is a multi-vendor service that also offers Quantinuum targets.
+
 
 ## Sources
 

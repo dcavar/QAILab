@@ -5,7 +5,6 @@ author: Damir Cavar
 tags: [quantum_computing, sdk, overview, quantum_software, comparison]
 excerpt: "An overview of quantum SDKs and platforms, both current and outdated, with a quick guide to choosing one by goal."
 ---
-
 # Quantum SDKs and Platforms
 
 Created by: [Damir Cavar](https://damir.cavar.me/)
@@ -21,6 +20,7 @@ This page was generated with the help of [Google Search](https://www.google.com/
   - [Current SDKs and Environments](#current-sdks-and-environments)
     - [General-Purpose Frameworks](#general-purpose-frameworks)
     - [High-Level Languages and Algorithm Design](#high-level-languages-and-algorithm-design)
+    - [Circuit Languages and Exchange Formats](#circuit-languages-and-exchange-formats)
     - [Cloud Platforms and Portability](#cloud-platforms-and-portability)
       - [Multi-Vendor Cloud Services](#multi-vendor-cloud-services)
       - [Hardware Vendor Cloud Services](#hardware-vendor-cloud-services)
@@ -68,6 +68,7 @@ This overview covers every SDK, toolkit and platform with a note in this folder,
 - **Current**: has a release or repository activity in 2026, and no notice that it has been retired.
 - **Outdated**: archived, declared unmaintained, replaced by a successor, inactive for over a year, or no longer working from its published package.
 
+
 ## Current SDKs and Environments
 
 ### General-Purpose Frameworks
@@ -84,6 +85,7 @@ This overview covers every SDK, toolkit and platform with a note in this folder,
 
 See also [Comparison Qiskit - Cirq - PennyLane](/SDKs/Comparison%20Qiskit%20-%20Cirq%20-%20PennyLane) and The Wolfram Quantum Framework for All Quantum Systems.
 
+
 ### High-Level Languages and Algorithm Design
 
 | SDK | Best for | Latest version | Local note |
@@ -94,9 +96,18 @@ See also [Comparison Qiskit - Cirq - PennyLane](/SDKs/Comparison%20Qiskit%20-%20
 | [Quantinuum TKET](https://docs.quantinuum.com/tket/) ([GitHub](https://github.com/quantinuum/tket)) and [Guppy](https://docs.quantinuum.com/guppy/) ([GitHub](https://github.com/quantinuum/guppylang)) | Compilation ([TKET](/SDKs/Quantinuum%20TKET%20and%20Guppy)) and fault-tolerant programs ([Guppy](/SDKs/Quantinuum%20TKET%20and%20Guppy)) | [pytket](/SDKs/Quantinuum%20TKET%20and%20Guppy) 2.18.6, guppylang 1.3.0 (Dec 2026) | [Quantinuum TKET and Guppy](/SDKs/Quantinuum%20TKET%20and%20Guppy) |
 | [Silq](https://silq-lang.org) ([GitHub](https://github.com/silq-lang/silq)) | Language research with safe uncomputation | No numbered release found; repository active | [Silq](/SDKs/Silq) |
 
+
+### Circuit Languages and Exchange Formats
+
+| Language | Best for | Latest version | Local note |
+|---|---|---|---|
+| [OpenQASM (Open Quantum Assembly Language)](https://openqasm.com/) ([GitHub](https://github.com/openqasm/openqasm)) | Exchanging circuits between SDKs and submitting them to hardware | Specification 3.1.0 (May 2024) | [OpenQASM](/SDKs/OpenQASM) |
+
+
 ### Cloud Platforms and Portability
 
 The SDKs in the other sections write the programs; the services below run them on remote QPUs and simulators. They are grouped by kind: services that host several vendors, services run by a single hardware maker, and cloud-hosted compilers.
+
 
 #### Multi-Vendor Cloud Services
 
@@ -106,6 +117,7 @@ The SDKs in the other sections write the programs; the services below run them o
 | [Azure Quantum](https://quantum.microsoft.com/) ([docs](https://learn.microsoft.com/en-us/azure/quantum/)) | [Quantinuum](https://www.quantinuum.com/), [IonQ](https://www.ionq.com/), [Pasqal](https://www.pasqal.com/) and [Rigetti](https://www.rigetti.com/) targets, plus the resource estimator | [Microsoft QDK](/SDKs/Microsoft%20Quantum%20Development%20Kit%20-%20QDK) 1.35.0 (Dec 2026) | [Microsoft Quantum Development Kit - QDK](/SDKs/Microsoft%20Quantum%20Development%20Kit%20-%20QDK) |
 | [qBraid](https://www.qbraid.com/) ([GitHub](https://github.com/qBraid/qBraid)) | Many providers through one account, plus the qBraid Lab notebook environment | [qBraid SDK](https://docs.qbraid.com/v2/sdk) 0.13.1 (Nov 2026) | [qBraid SDK](/SDKs/qBraid%20SDK) |
 | [Strangeworks](https://strangeworks.com/) | Several vendors' QPUs, reachable from the Wolfram Quantum Framework | Not covered in the notes | [Wolfram Quantum Framework](/SDKs/Wolfram%20Quantum%20Framework) |
+
 
 #### Hardware Vendor Cloud Services
 
@@ -126,6 +138,7 @@ The SDKs in the other sections write the programs; the services below run them o
 
 The Xanadu Cloud endpoints for [Strawberry Fields](/SDKs/Xanadu%20Strawberry%20Fields) have been shut down; see [Outdated SDKs and Environments](#outdated-sdks-and-environments).
 
+
 #### Cloud Compilation and Synthesis Services
 
 | Service | What it does | Client SDK | Local note |
@@ -133,6 +146,7 @@ The Xanadu Cloud endpoints for [Strawberry Fields](/SDKs/Xanadu%20Strawberry%20F
 | [Infleqtion Superstaq](https://infleqtion.com/quantum-software/) | Cloud-hosted compiler that tunes circuits to a specific device, including [IBM Quantum](https://www.ibm.com/quantum) backends | `qiskit-superstaq`, `cirq-superstaq` 0.5.70 (Sep 2026) | [Infleqtion Superstaq](/SDKs/Infleqtion%20Superstaq) |
 | [Classiq Platform](https://www.classiq.io/) | Cloud-hosted circuit synthesis, with execution on [Amazon Braket](/SDKs/Amazon%20Braket), [Azure Quantum](https://quantum.microsoft.com/) and [IBM Quantum](https://www.ibm.com/quantum) | `classiq` 1.41.0 (Dec 2026) | [Classiq Platform](/SDKs/Classiq%20Platform) |
 | Q-CTRL [Fire Opal](https://q-ctrl.com/fire-opal) | Error suppression applied to jobs run on IBM Cloud, [Amazon Braket](/SDKs/Amazon%20Braket) and [IonQ](https://www.ionq.com/) | `fire-opal` 13.3.0 (Dec 2026) | [Q-CTRL Fire Opal and Boulder Opal](/SDKs/Q-CTRL%20Fire%20Opal%20and%20Boulder%20Opal) |
+
 
 ### Hardware Vendor SDKs
 
@@ -145,6 +159,7 @@ The Xanadu Cloud endpoints for [Strawberry Fields](/SDKs/Xanadu%20Strawberry%20F
 | [China Telecom Cqlib](https://qc.zdxlz.com/) ([GitHub](https://github.com/cq-lib/cqlib)) | [China Telecom](https://www.chinatelecom-h.com/en/)'s quantum cloud | 2.0.0 (Dec 2026) | [China Telecom Cqlib](/SDKs/China%20Telecom%20Cqlib) |
 | [QpiAI Quantum SDK](https://www.qpiai.tech/) ([GitHub](https://github.com/qpiai/quantum-sdk)) | [QpiAI](https://qpiai.tech/), superconducting | 0.9.0 (Dec 2026) | [QpiAI Quantum SDK](/SDKs/QpiAI%20Quantum%20SDK) |
 
+
 ### Neutral Atoms
 
 | SDK or system | Best for | Latest version | Local note |
@@ -153,12 +168,14 @@ The Xanadu Cloud endpoints for [Strawberry Fields](/SDKs/Xanadu%20Strawberry%20F
 | [QuEra Aquila](https://www.quera.com/aquila) | The 256-qubit analog machine itself (hardware, not an SDK) | Available through [Amazon Braket](/SDKs/Amazon%20Braket), per the note | [QuEra Aquila](/SDKs/QuEra%20Aquila) |
 | [Pasqal Pulser](https://docs.pasqal.com/pulser/) ([GitHub](https://github.com/pasqal-io/Pulser)) | Pulse sequences for [Pasqal](https://www.pasqal.com/) devices | 1.10.3 (Dec 2026) | [Pasqal Pulser](/SDKs/Pasqal%20Pulser) |
 
+
 ### Photonics
 
 | SDK | Best for | Latest version | Local note |
 |---|---|---|---|
 | [Quandela Perceval](https://perceval.quandela.net) ([GitHub](https://github.com/Quandela/Perceval)) | Single-photon circuits and [Quandela](https://www.quandela.com/) QPUs | 1.3.2 (Dec 2026) | [Quandela Perceval](/SDKs/Quandela%20Perceval) |
 | [Piquasso](https://piquasso.com) ([GitHub](https://github.com/Budapest-Quantum-Computing-Group/piquasso)) | Simulating squeezed-light and photon-counting circuits | 8.1.0 (Nov 2026) | [Piquasso](/SDKs/Piquasso) |
+
 
 ### Quantum Machine Learning
 
@@ -171,6 +188,7 @@ The Xanadu Cloud endpoints for [Strawberry Fields](/SDKs/Xanadu%20Strawberry%20F
 
 [PennyLane](/SDKs/PennyLane) is also a main choice in this area.
 
+
 ### Chemistry and Variational Algorithms
 
 | SDK | Best for | Latest version | Local note |
@@ -178,6 +196,7 @@ The Xanadu Cloud endpoints for [Strawberry Fields](/SDKs/Xanadu%20Strawberry%20F
 | [Google OpenFermion](https://quantumai.google/openfermion) ([GitHub](https://github.com/quantumlib/OpenFermion)) | Mapping fermionic Hamiltonians to qubits | 1.8.1 (Jul 2026) | [Google OpenFermion](/SDKs/Google%20OpenFermion) |
 | [Tequila](https://tequilahub.github.io/tequila-tutorials/) ([GitHub](https://github.com/tequilahub/tequila)) | Variational algorithms in near-mathematical notation | 1.9.12 (Oct 2026) | [Tequila](/SDKs/Tequila) |
 | [QunaSys QURI SDK](https://quri-sdk.qunasys.com/) ([GitHub](https://github.com/QunaSys/quri-sdk)) | Portable algorithms and resource estimation | 0.29.0 (Dec 2026) | [QunaSys QURI SDK](/SDKs/QunaSys%20QURI%20SDK) |
+
 
 ### Compilation, Optimization and Verification
 
@@ -191,6 +210,7 @@ The Xanadu Cloud endpoints for [Strawberry Fields](/SDKs/Xanadu%20Strawberry%20F
 | [MQT QMAP](https://mqt.readthedocs.io/projects/qmap/) ([GitHub](https://github.com/munich-quantum-toolkit/qmap)) | Mapping circuits to hardware connectivity | 3.11.0 (Oct 2026) | [Munich Quantum Toolkit QMAP - MQT QMAP](/SDKs/Munich%20Quantum%20Toolkit%20QMAP%20-%20MQT%20QMAP) |
 | [MQT QCEC](https://mqt.readthedocs.io/projects/qcec/) ([GitHub](https://github.com/munich-quantum-toolkit/qcec)) | Proving two circuits equivalent | 3.12.0 (Nov 2026) | [Munich Quantum Toolkit Quantum Circuit Equivalence Checking - MQT QCEC](/SDKs/Munich%20Quantum%20Toolkit%20Quantum%20Circuit%20Equivalence%20Checking%20-%20MQT%20QCEC) |
 
+
 ### Fault Tolerance and Error Handling
 
 | SDK | Best for | Latest version | Local note |
@@ -201,6 +221,7 @@ The Xanadu Cloud endpoints for [Strawberry Fields](/SDKs/Xanadu%20Strawberry%20F
 | [Mitiq](https://mitiq.readthedocs.io) ([GitHub](https://github.com/unitaryfoundation/mitiq)) | Open-source error mitigation | 1.2.0 (Dec 2026) | [Mitiq](/SDKs/Mitiq) |
 | Q-CTRL [Fire Opal](https://q-ctrl.com/fire-opal) and [Boulder Opal](https://q-ctrl.com/boulder-opal) | Commercial error suppression and pulse design | 13.3.0 and 7.0.1 (Dec 2026) | [Q-CTRL Fire Opal and Boulder Opal](/SDKs/Q-CTRL%20Fire%20Opal%20and%20Boulder%20Opal) |
 
+
 ### Simulators
 
 | SDK | Best for | Latest version | Local note |
@@ -210,6 +231,7 @@ The Xanadu Cloud endpoints for [Strawberry Fields](/SDKs/Xanadu%20Strawberry%20F
 | [QuTiP](https://qutip.org) ([GitHub](https://github.com/qutip/qutip)) | Open-system dynamics; note also covers [Dynamiqs](/SDKs/QuTiP) | 5.4.0 (Dec 2026) | [QuTiP](/SDKs/QuTiP) |
 | [MQT DDSIM](https://mqt.readthedocs.io/projects/ddsim/) ([GitHub](https://github.com/munich-quantum-toolkit/ddsim)) and [MQT YAQS](https://mqt.readthedocs.io/projects/yaqs/) ([GitHub](https://github.com/munich-quantum-toolkit/yaqs)) | Decision-diagram and open-system simulation | 2.7.0 and 0.7.0 (Oct 2026) | [Munich Quantum Toolkit Simulation Engines - MQT DDSIM and MQT YAQS](/SDKs/Munich%20Quantum%20Toolkit%20Simulation%20Engines%20-%20MQT%20DDSIM%20and%20MQT%20YAQS) |
 
+
 ### Control Electronics and HPC Integration
 
 | SDK or environment | Best for | Latest version | Local note |
@@ -218,6 +240,7 @@ The Xanadu Cloud endpoints for [Strawberry Fields](/SDKs/Xanadu%20Strawberry%20F
 | [Munich Quantum Software Stack (MQSS)](https://www.munich-quantum-valley.de/research/research-areas/mqss) ([GitHub](https://github.com/Munich-Quantum-Software-Stack)) | Connecting quantum workflows to HPC centers | A stack of projects, not one release | [Munich Quantum Software Stack - MQSS](/SDKs/Munich%20Quantum%20Software%20Stack%20-%20MQSS)<br>**Components:**<br>• [Munich Quantum Toolkit - MQT](/SDKs/Munich%20Quantum%20Toolkit%20-%20MQT)<br>• [Munich Quantum Toolkit Quantum Device Management Interface - QDMI](/SDKs/Munich%20Quantum%20Toolkit%20Quantum%20Device%20Management%20Interface%20-%20QDMI) |
 | [Quantum Device Management Interface (QDMI)](https://munich-quantum-software-stack.github.io/QDMI/) ([GitHub](https://github.com/Munich-Quantum-Software-Stack/QDMI)) | Vendor-neutral device interface in C | Repository active in Dec 2026 | [Munich Quantum Toolkit Quantum Device Management Interface - QDMI](/SDKs/Munich%20Quantum%20Toolkit%20Quantum%20Device%20Management%20Interface%20-%20QDMI) |
 | [Open Quantum-HPC Software Ecosystem (openQSE)](https://openqse.org/) ([GitHub](https://github.com/openQSE)) | Emerging standards for quantum and HPC systems | Early stage; v0.1 specification planned for mid-2027, per the note | [Open Quantum-HPC Software Ecosystem - OpenQSE](/SDKs/Open%20Quantum-HPC%20Software%20Ecosystem%20-%20OpenQSE) |
+
 
 ## Outdated SDKs and Environments
 
